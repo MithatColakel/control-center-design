@@ -20,13 +20,13 @@
       "x": 0,
       "y": 0,
       "w": 1200,
-      "h": 1143,
+      "h": 1377,
       "page": "desktop",
       "title": "VPN Control Center · screens"
     },
     "Desktop-Login-Default.dc.html": {
       "x": 0,
-      "y": 1503,
+      "y": 1737,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -34,7 +34,7 @@
     },
     "Desktop-Login-Error.dc.html": {
       "x": 1560,
-      "y": 1503,
+      "y": 1737,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -42,7 +42,7 @@
     },
     "Desktop-Login-Busy.dc.html": {
       "x": 3120,
-      "y": 1503,
+      "y": 1737,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -50,7 +50,7 @@
     },
     "Desktop-Login-Dark.dc.html": {
       "x": 4680,
-      "y": 1503,
+      "y": 1737,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -58,7 +58,7 @@
     },
     "Mobile-Overview-Menu.dc.html": {
       "x": 6240,
-      "y": 1503,
+      "y": 1737,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -66,7 +66,7 @@
     },
     "Desktop-Users-List.dc.html": {
       "x": 0,
-      "y": 3003,
+      "y": 3237,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -74,7 +74,7 @@
     },
     "Desktop-Users-Saved.dc.html": {
       "x": 1560,
-      "y": 3003,
+      "y": 3237,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -82,7 +82,7 @@
     },
     "Desktop-Users-SaveUser.dc.html": {
       "x": 3120,
-      "y": 3003,
+      "y": 3237,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -90,7 +90,7 @@
     },
     "Desktop-Users-NoMatch.dc.html": {
       "x": 4680,
-      "y": 3003,
+      "y": 3237,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -98,7 +98,7 @@
     },
     "Desktop-User360-Connections.dc.html": {
       "x": 0,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -106,7 +106,7 @@
     },
     "Desktop-User360-Logins.dc.html": {
       "x": 1560,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -114,7 +114,7 @@
     },
     "Desktop-User360-Purchases.dc.html": {
       "x": 3120,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -122,7 +122,7 @@
     },
     "Desktop-User360-Support.dc.html": {
       "x": 4680,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -130,7 +130,7 @@
     },
     "Desktop-User360-Notifications.dc.html": {
       "x": 6240,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -138,7 +138,7 @@
     },
     "Desktop-User360-Reports.dc.html": {
       "x": 7800,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -146,7 +146,7 @@
     },
     "Desktop-User360-SendPush.dc.html": {
       "x": 9360,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -154,7 +154,7 @@
     },
     "Desktop-User360-ConfirmDelete.dc.html": {
       "x": 10920,
-      "y": 4589,
+      "y": 4823,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -162,7 +162,7 @@
     },
     "Desktop-Support-Tickets.dc.html": {
       "x": 0,
-      "y": 6175,
+      "y": 6409,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -170,7 +170,7 @@
     },
     "Desktop-Support-ConfirmReply.dc.html": {
       "x": 1560,
-      "y": 6175,
+      "y": 6409,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -178,7 +178,7 @@
     },
     "Desktop-Support-Answered.dc.html": {
       "x": 3120,
-      "y": 6175,
+      "y": 6409,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -186,7 +186,7 @@
     },
     "Desktop-Support-Ratings.dc.html": {
       "x": 4680,
-      "y": 6175,
+      "y": 6409,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -194,7 +194,7 @@
     },
     "Desktop-Notifications-List.dc.html": {
       "x": 0,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -202,7 +202,7 @@
     },
     "Desktop-Notifications-EditRule.dc.html": {
       "x": 1560,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -210,7 +210,7 @@
     },
     "Desktop-Notifications-Assistant.dc.html": {
       "x": 3120,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -218,7 +218,7 @@
     },
     "Desktop-Notifications-Translations.dc.html": {
       "x": 4680,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -226,7 +226,7 @@
     },
     "Desktop-Notifications-Placements.dc.html": {
       "x": 6240,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -234,7 +234,7 @@
     },
     "Desktop-Notifications-ConfirmRun.dc.html": {
       "x": 7800,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -242,7 +242,7 @@
     },
     "Desktop-Notifications-ConfirmDelete.dc.html": {
       "x": 9360,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 1100,
       "page": "desktop",
@@ -250,7 +250,7 @@
     },
     "Desktop-Notifications-NoMatch.dc.html": {
       "x": 10920,
-      "y": 7761,
+      "y": 7995,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -258,7 +258,7 @@
     },
     "Desktop-Reports-Default.dc.html": {
       "x": 0,
-      "y": 9461,
+      "y": 9695,
       "w": 1440,
       "h": 1555,
       "page": "desktop",
@@ -266,7 +266,7 @@
     },
     "Desktop-Reports-SessionTrace.dc.html": {
       "x": 1560,
-      "y": 9461,
+      "y": 9695,
       "w": 1440,
       "h": 1555,
       "page": "desktop",
@@ -274,7 +274,7 @@
     },
     "Desktop-Failures-Default.dc.html": {
       "x": 0,
-      "y": 11616,
+      "y": 11850,
       "w": 1440,
       "h": 1436,
       "page": "desktop",
@@ -282,7 +282,7 @@
     },
     "Desktop-ConnectTime-Default.dc.html": {
       "x": 0,
-      "y": 13652,
+      "y": 13886,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -290,7 +290,7 @@
     },
     "Desktop-ConnectTime-Error.dc.html": {
       "x": 1560,
-      "y": 13652,
+      "y": 13886,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -298,7 +298,7 @@
     },
     "Desktop-Usage-Default.dc.html": {
       "x": 0,
-      "y": 15238,
+      "y": 15472,
       "w": 1440,
       "h": 1556,
       "page": "desktop",
@@ -306,7 +306,7 @@
     },
     "Desktop-Ads-Default.dc.html": {
       "x": 0,
-      "y": 17394,
+      "y": 17628,
       "w": 1440,
       "h": 1093,
       "page": "desktop",
@@ -314,7 +314,7 @@
     },
     "Desktop-Ads-Empty.dc.html": {
       "x": 1560,
-      "y": 17394,
+      "y": 17628,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -322,7 +322,7 @@
     },
     "Desktop-ChangeHistory-List.dc.html": {
       "x": 0,
-      "y": 19087,
+      "y": 19321,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -330,7 +330,7 @@
     },
     "Desktop-ChangeHistory-NoMatch.dc.html": {
       "x": 1560,
-      "y": 19087,
+      "y": 19321,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -338,7 +338,7 @@
     },
     "Desktop-AppVersions-iOS.dc.html": {
       "x": 0,
-      "y": 20673,
+      "y": 20907,
       "w": 1440,
       "h": 1090,
       "page": "desktop",
@@ -346,7 +346,7 @@
     },
     "Desktop-AppVersions-Android.dc.html": {
       "x": 1560,
-      "y": 20673,
+      "y": 20907,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -354,7 +354,7 @@
     },
     "Desktop-AppVersions-macOS.dc.html": {
       "x": 3120,
-      "y": 20673,
+      "y": 20907,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -362,7 +362,7 @@
     },
     "Desktop-AppVersions-ConfirmMinimum.dc.html": {
       "x": 4680,
-      "y": 20673,
+      "y": 20907,
       "w": 1440,
       "h": 1090,
       "page": "desktop",
@@ -370,7 +370,7 @@
     },
     "Desktop-AppVersions-RouteError.dc.html": {
       "x": 6240,
-      "y": 20673,
+      "y": 20907,
       "w": 1440,
       "h": 1151,
       "page": "desktop",
@@ -378,7 +378,7 @@
     },
     "Desktop-ReachRules-Default.dc.html": {
       "x": 0,
-      "y": 22424,
+      "y": 22658,
       "w": 1440,
       "h": 1233,
       "page": "desktop",
@@ -386,7 +386,7 @@
     },
     "Desktop-ReachRules-ConfirmSteer.dc.html": {
       "x": 1560,
-      "y": 22424,
+      "y": 22658,
       "w": 1440,
       "h": 1233,
       "page": "desktop",
@@ -394,7 +394,7 @@
     },
     "Desktop-ReachRules-ConfirmRuleOff.dc.html": {
       "x": 3120,
-      "y": 22424,
+      "y": 22658,
       "w": 1440,
       "h": 1233,
       "page": "desktop",
@@ -402,7 +402,7 @@
     },
     "Desktop-ApiHealth-Default.dc.html": {
       "x": 0,
-      "y": 24257,
+      "y": 24491,
       "w": 1440,
       "h": 1219,
       "page": "desktop",
@@ -410,7 +410,7 @@
     },
     "Desktop-ApiHealth-Error.dc.html": {
       "x": 1560,
-      "y": 24257,
+      "y": 24491,
       "w": 1440,
       "h": 1151,
       "page": "desktop",
@@ -418,7 +418,7 @@
     },
     "Mobile-User360-Connections.dc.html": {
       "x": 0,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 2372,
       "page": "desktop",
@@ -426,7 +426,7 @@
     },
     "Mobile-User360-Logins.dc.html": {
       "x": 495,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 2013,
       "page": "desktop",
@@ -434,7 +434,7 @@
     },
     "Mobile-User360-Purchases.dc.html": {
       "x": 990,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 1599,
       "page": "desktop",
@@ -442,7 +442,7 @@
     },
     "Mobile-User360-Support.dc.html": {
       "x": 1485,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 1930,
       "page": "desktop",
@@ -450,7 +450,7 @@
     },
     "Mobile-User360-Notifications.dc.html": {
       "x": 1980,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 1993,
       "page": "desktop",
@@ -458,7 +458,7 @@
     },
     "Mobile-User360-Reports.dc.html": {
       "x": 2475,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 1791,
       "page": "desktop",
@@ -466,7 +466,7 @@
     },
     "Mobile-User360-SendPush.dc.html": {
       "x": 2970,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -474,7 +474,7 @@
     },
     "Mobile-User360-ConfirmDelete.dc.html": {
       "x": 3465,
-      "y": 26076,
+      "y": 26310,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -482,7 +482,7 @@
     },
     "Mobile-Support-Tickets.dc.html": {
       "x": 0,
-      "y": 29048,
+      "y": 29282,
       "w": 375,
       "h": 773,
       "page": "desktop",
@@ -490,7 +490,7 @@
     },
     "Mobile-Support-Ticket.dc.html": {
       "x": 495,
-      "y": 29048,
+      "y": 29282,
       "w": 375,
       "h": 850,
       "page": "desktop",
@@ -498,7 +498,7 @@
     },
     "Mobile-Support-ConfirmReply.dc.html": {
       "x": 990,
-      "y": 29048,
+      "y": 29282,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -506,7 +506,7 @@
     },
     "Mobile-Support-Answered.dc.html": {
       "x": 1485,
-      "y": 29048,
+      "y": 29282,
       "w": 375,
       "h": 676,
       "page": "desktop",
@@ -514,7 +514,7 @@
     },
     "Mobile-Support-Ratings.dc.html": {
       "x": 1980,
-      "y": 29048,
+      "y": 29282,
       "w": 375,
       "h": 1562,
       "page": "desktop",
@@ -522,7 +522,7 @@
     },
     "Desktop-Overview-Default.dc.html": {
       "x": 0,
-      "y": 31210,
+      "y": 31444,
       "w": 1440,
       "h": 1348,
       "page": "desktop",
@@ -530,7 +530,7 @@
     },
     "Desktop-Overview-Acknowledged.dc.html": {
       "x": 1560,
-      "y": 31210,
+      "y": 31444,
       "w": 1440,
       "h": 1348,
       "page": "desktop",
@@ -538,7 +538,7 @@
     },
     "Desktop-Overview-AllClear.dc.html": {
       "x": 3120,
-      "y": 31210,
+      "y": 31444,
       "w": 1440,
       "h": 1140,
       "page": "desktop",
@@ -546,7 +546,7 @@
     },
     "Desktop-Overview-Loading.dc.html": {
       "x": 4680,
-      "y": 31210,
+      "y": 31444,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -554,7 +554,7 @@
     },
     "Desktop-Overview-CardError.dc.html": {
       "x": 6240,
-      "y": 31210,
+      "y": 31444,
       "w": 1440,
       "h": 1344,
       "page": "desktop",
@@ -562,7 +562,7 @@
     },
     "Desktop-Overview-Dark.dc.html": {
       "x": 7800,
-      "y": 31210,
+      "y": 31444,
       "w": 1440,
       "h": 1348,
       "page": "desktop",
@@ -570,7 +570,7 @@
     },
     "Desktop-Server360-Summary.dc.html": {
       "x": 0,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 1392,
       "page": "desktop",
@@ -578,7 +578,7 @@
     },
     "Desktop-Server360-Down.dc.html": {
       "x": 1560,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 1392,
       "page": "desktop",
@@ -586,7 +586,7 @@
     },
     "Desktop-Server360-Live.dc.html": {
       "x": 3120,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -594,7 +594,7 @@
     },
     "Desktop-Server360-Usage.dc.html": {
       "x": 4680,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -602,7 +602,7 @@
     },
     "Desktop-Server360-ConnectResults.dc.html": {
       "x": 6240,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 1093,
       "page": "desktop",
@@ -610,7 +610,7 @@
     },
     "Desktop-Server360-Unreachable.dc.html": {
       "x": 7800,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -618,7 +618,7 @@
     },
     "Desktop-Server360-Uptime.dc.html": {
       "x": 9360,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -626,7 +626,7 @@
     },
     "Desktop-Server360-UsedBy.dc.html": {
       "x": 10920,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -634,7 +634,7 @@
     },
     "Desktop-Server360-ChangeHistory.dc.html": {
       "x": 12480,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -642,7 +642,7 @@
     },
     "Desktop-Server360-Manage.dc.html": {
       "x": 14040,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -650,7 +650,7 @@
     },
     "Desktop-Server360-Logs.dc.html": {
       "x": 15600,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -658,7 +658,7 @@
     },
     "Desktop-Server360-ConfirmRestartAll.dc.html": {
       "x": 17160,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -666,7 +666,7 @@
     },
     "Desktop-Server360-ConfirmRestartOne.dc.html": {
       "x": 18720,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -674,7 +674,7 @@
     },
     "Desktop-Server360-ConfirmStop.dc.html": {
       "x": 20280,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -682,7 +682,7 @@
     },
     "Desktop-Server360-ConfirmGitPull.dc.html": {
       "x": 21840,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -690,7 +690,7 @@
     },
     "Desktop-Server360-Checkout.dc.html": {
       "x": 23400,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -698,7 +698,7 @@
     },
     "Desktop-Server360-ConfirmUpdate.dc.html": {
       "x": 24960,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -706,7 +706,7 @@
     },
     "Desktop-Server360-ConfirmReinstall.dc.html": {
       "x": 26520,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -714,7 +714,7 @@
     },
     "Desktop-Server360-ConfirmDelete.dc.html": {
       "x": 28080,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -722,7 +722,7 @@
     },
     "Desktop-Server360-ConfirmDestroy.dc.html": {
       "x": 29640,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -730,7 +730,7 @@
     },
     "Desktop-Server360-BlockPair.dc.html": {
       "x": 31200,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -738,7 +738,7 @@
     },
     "Desktop-Server360-Dark.dc.html": {
       "x": 32760,
-      "y": 33158,
+      "y": 33392,
       "w": 1440,
       "h": 1392,
       "page": "desktop",
@@ -746,7 +746,7 @@
     },
     "Desktop-Country360-Default.dc.html": {
       "x": 0,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1929,
       "page": "desktop",
@@ -754,7 +754,7 @@
     },
     "Desktop-Country360-OrderChanges.dc.html": {
       "x": 1560,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1877,
       "page": "desktop",
@@ -762,7 +762,7 @@
     },
     "Desktop-Country360-EditOrder.dc.html": {
       "x": 3120,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1363,
       "page": "desktop",
@@ -770,7 +770,7 @@
     },
     "Desktop-Country360-Review.dc.html": {
       "x": 4680,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1929,
       "page": "desktop",
@@ -778,7 +778,7 @@
     },
     "Desktop-Country360-BlockPair.dc.html": {
       "x": 6240,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1929,
       "page": "desktop",
@@ -786,7 +786,7 @@
     },
     "Desktop-Country360-TooLittleData.dc.html": {
       "x": 7800,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1272,
       "page": "desktop",
@@ -794,7 +794,7 @@
     },
     "Desktop-Country360-Dark.dc.html": {
       "x": 9360,
-      "y": 35150,
+      "y": 35384,
       "w": 1440,
       "h": 1929,
       "page": "desktop",
@@ -802,7 +802,7 @@
     },
     "Desktop-Country360-Settings.dc.html": {
       "x": 0,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1865,
       "page": "desktop",
@@ -810,7 +810,7 @@
     },
     "Desktop-Country360-SettingsLoading.dc.html": {
       "x": 1560,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1240,
       "page": "desktop",
@@ -818,7 +818,7 @@
     },
     "Desktop-Country360-SettingsEmpty.dc.html": {
       "x": 3120,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -826,7 +826,7 @@
     },
     "Desktop-Country360-SettingsError.dc.html": {
       "x": 4680,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -834,7 +834,7 @@
     },
     "Desktop-Country360-ConfirmModeOn.dc.html": {
       "x": 6240,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1865,
       "page": "desktop",
@@ -842,7 +842,7 @@
     },
     "Desktop-Country360-ConfirmSwitchOff.dc.html": {
       "x": 7800,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1865,
       "page": "desktop",
@@ -850,7 +850,7 @@
     },
     "Desktop-Country360-ConfirmPromote.dc.html": {
       "x": 9360,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1865,
       "page": "desktop",
@@ -858,7 +858,7 @@
     },
     "Desktop-Country360-NetworkRow.dc.html": {
       "x": 10920,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1865,
       "page": "desktop",
@@ -866,7 +866,7 @@
     },
     "Desktop-Country360-ConfirmRestore.dc.html": {
       "x": 12480,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 1865,
       "page": "desktop",
@@ -874,7 +874,7 @@
     },
     "Desktop-ApiDomains-PublishRefused.dc.html": {
       "x": 14040,
-      "y": 37679,
+      "y": 37913,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -882,7 +882,7 @@
     },
     "Desktop-AppServerList-Relation.dc.html": {
       "x": 0,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 1393,
       "page": "desktop",
@@ -890,7 +890,7 @@
     },
     "Desktop-AppServerList-ListItems.dc.html": {
       "x": 1560,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -898,7 +898,7 @@
     },
     "Desktop-AppServerList-LoadBalancers.dc.html": {
       "x": 3120,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -906,7 +906,7 @@
     },
     "Desktop-AppServerList-AddListItem.dc.html": {
       "x": 4680,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -914,7 +914,7 @@
     },
     "Desktop-AppServerList-EditListItem.dc.html": {
       "x": 6240,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -922,7 +922,7 @@
     },
     "Desktop-AppServerList-ItemHistory.dc.html": {
       "x": 7800,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -930,7 +930,7 @@
     },
     "Desktop-AppServerList-DeleteListItem.dc.html": {
       "x": 9360,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -938,7 +938,7 @@
     },
     "Desktop-AppServerList-NewLB.dc.html": {
       "x": 10920,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -946,7 +946,7 @@
     },
     "Desktop-AppServerList-EditLB.dc.html": {
       "x": 12480,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 1393,
       "page": "desktop",
@@ -954,7 +954,7 @@
     },
     "Desktop-AppServerList-DeleteLB.dc.html": {
       "x": 14040,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 1393,
       "page": "desktop",
@@ -962,7 +962,7 @@
     },
     "Desktop-AppServerList-AddBackup.dc.html": {
       "x": 15600,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 1393,
       "page": "desktop",
@@ -970,7 +970,7 @@
     },
     "Desktop-AppServerList-RemoveBackup.dc.html": {
       "x": 17160,
-      "y": 40833,
+      "y": 41067,
       "w": 1440,
       "h": 1393,
       "page": "desktop",
@@ -978,7 +978,7 @@
     },
     "Desktop-Countries-List.dc.html": {
       "x": 0,
-      "y": 42826,
+      "y": 43060,
       "w": 1440,
       "h": 1058,
       "page": "desktop",
@@ -986,7 +986,7 @@
     },
     "Desktop-Countries-UnreachablePairs.dc.html": {
       "x": 1560,
-      "y": 42826,
+      "y": 43060,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -994,7 +994,7 @@
     },
     "Desktop-Countries-ManualBlock.dc.html": {
       "x": 3120,
-      "y": 42826,
+      "y": 43060,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1002,7 +1002,7 @@
     },
     "Desktop-Countries-NoMatch.dc.html": {
       "x": 4680,
-      "y": 42826,
+      "y": 43060,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1010,7 +1010,7 @@
     },
     "Desktop-Countries-Terms.dc.html": {
       "x": 6240,
-      "y": 42826,
+      "y": 43060,
       "w": 1440,
       "h": 1058,
       "page": "desktop",
@@ -1018,7 +1018,7 @@
     },
     "Desktop-Servers-List.dc.html": {
       "x": 0,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1026,7 +1026,7 @@
     },
     "Desktop-Servers-AddServer.dc.html": {
       "x": 1560,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1034,7 +1034,7 @@
     },
     "Desktop-Servers-AddExisting.dc.html": {
       "x": 3120,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1042,7 +1042,7 @@
     },
     "Desktop-Servers-AddManual.dc.html": {
       "x": 4680,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1050,7 +1050,7 @@
     },
     "Desktop-Servers-ConfirmCreate.dc.html": {
       "x": 6240,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1058,7 +1058,7 @@
     },
     "Desktop-Servers-Installing.dc.html": {
       "x": 7800,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1066,7 +1066,7 @@
     },
     "Desktop-Servers-ConfirmRollingUpdate.dc.html": {
       "x": 9360,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1074,7 +1074,7 @@
     },
     "Desktop-Servers-ConfirmDelete.dc.html": {
       "x": 10920,
-      "y": 44484,
+      "y": 44718,
       "w": 1440,
       "h": 1189,
       "page": "desktop",
@@ -1082,7 +1082,7 @@
     },
     "Desktop-Uptime-Month.dc.html": {
       "x": 0,
-      "y": 46273,
+      "y": 46507,
       "w": 1440,
       "h": 1090,
       "page": "desktop",
@@ -1090,7 +1090,7 @@
     },
     "Desktop-Uptime-AddWindow.dc.html": {
       "x": 1560,
-      "y": 46273,
+      "y": 46507,
       "w": 1440,
       "h": 1090,
       "page": "desktop",
@@ -1098,7 +1098,7 @@
     },
     "Desktop-Uptime-EditWindow.dc.html": {
       "x": 3120,
-      "y": 46273,
+      "y": 46507,
       "w": 1440,
       "h": 1090,
       "page": "desktop",
@@ -1106,7 +1106,7 @@
     },
     "Desktop-Uptime-DeleteWindow.dc.html": {
       "x": 4680,
-      "y": 46273,
+      "y": 46507,
       "w": 1440,
       "h": 1090,
       "page": "desktop",
@@ -1114,7 +1114,7 @@
     },
     "Desktop-Providers-List.dc.html": {
       "x": 0,
-      "y": 47963,
+      "y": 48197,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1122,7 +1122,7 @@
     },
     "Desktop-Providers-AddAccount.dc.html": {
       "x": 1560,
-      "y": 47963,
+      "y": 48197,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1130,7 +1130,7 @@
     },
     "Desktop-Providers-EditKey.dc.html": {
       "x": 3120,
-      "y": 47963,
+      "y": 48197,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1138,7 +1138,7 @@
     },
     "Desktop-Providers-ConfirmDelete.dc.html": {
       "x": 4680,
-      "y": 47963,
+      "y": 48197,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1146,7 +1146,7 @@
     },
     "Desktop-Providers-Empty.dc.html": {
       "x": 6240,
-      "y": 47963,
+      "y": 48197,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1154,7 +1154,7 @@
     },
     "Desktop-Ladder-Fleet.dc.html": {
       "x": 0,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1162,7 +1162,7 @@
     },
     "Desktop-Ladder-DeadEndsByServer.dc.html": {
       "x": 1560,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1170,7 +1170,7 @@
     },
     "Desktop-Ladder-Timeline.dc.html": {
       "x": 3120,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1178,7 +1178,7 @@
     },
     "Desktop-Ladder-EditDefault.dc.html": {
       "x": 4680,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1186,7 +1186,7 @@
     },
     "Desktop-Ladder-ReviewDefault.dc.html": {
       "x": 6240,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1194,7 +1194,7 @@
     },
     "Desktop-Ladder-WhyChanged.dc.html": {
       "x": 7800,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1202,7 +1202,7 @@
     },
     "Desktop-Ladder-PickCountry.dc.html": {
       "x": 9360,
-      "y": 49549,
+      "y": 49783,
       "w": 1440,
       "h": 2539,
       "page": "desktop",
@@ -1210,7 +1210,7 @@
     },
     "Desktop-ApiDomains-Default.dc.html": {
       "x": 0,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1218,7 +1218,7 @@
     },
     "Desktop-ApiDomains-TrackDomain.dc.html": {
       "x": 1560,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1226,7 +1226,7 @@
     },
     "Desktop-ApiDomains-StopTracking.dc.html": {
       "x": 3120,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1234,7 +1234,7 @@
     },
     "Desktop-ApiDomains-EditDirectory.dc.html": {
       "x": 4680,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1242,7 +1242,7 @@
     },
     "Desktop-ApiDomains-RemoveHost.dc.html": {
       "x": 6240,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1250,7 +1250,7 @@
     },
     "Desktop-ApiDomains-PreviewJSON.dc.html": {
       "x": 7800,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1258,7 +1258,7 @@
     },
     "Desktop-ApiDomains-ConfirmPublish.dc.html": {
       "x": 9360,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1266,7 +1266,7 @@
     },
     "Desktop-ApiDomains-ConfirmBan.dc.html": {
       "x": 10920,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1274,7 +1274,7 @@
     },
     "Desktop-ApiDomains-CountryList.dc.html": {
       "x": 12480,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1282,7 +1282,7 @@
     },
     "Desktop-ApiDomains-ConfirmLiftBan.dc.html": {
       "x": 14040,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2554,
       "page": "desktop",
@@ -1290,7 +1290,7 @@
     },
     "Desktop-ApiDomains-PublishFailed.dc.html": {
       "x": 15600,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2704,
       "page": "desktop",
@@ -1298,7 +1298,7 @@
     },
     "Desktop-ApiDomains-Partial.dc.html": {
       "x": 17160,
-      "y": 52688,
+      "y": 52922,
       "w": 1440,
       "h": 2620,
       "page": "desktop",
@@ -1306,7 +1306,7 @@
     },
     "Mobile-Overview-Default.dc.html": {
       "x": 0,
-      "y": 55992,
+      "y": 56226,
       "w": 375,
       "h": 3447,
       "page": "desktop",
@@ -1314,7 +1314,7 @@
     },
     "Mobile-Overview-Acknowledged.dc.html": {
       "x": 495,
-      "y": 55992,
+      "y": 56226,
       "w": 375,
       "h": 3304,
       "page": "desktop",
@@ -1322,7 +1322,7 @@
     },
     "Mobile-Overview-AllClear.dc.html": {
       "x": 990,
-      "y": 55992,
+      "y": 56226,
       "w": 375,
       "h": 2641,
       "page": "desktop",
@@ -1330,7 +1330,7 @@
     },
     "Mobile-Overview-Loading.dc.html": {
       "x": 1485,
-      "y": 55992,
+      "y": 56226,
       "w": 375,
       "h": 1766,
       "page": "desktop",
@@ -1338,7 +1338,7 @@
     },
     "Mobile-Overview-CardError.dc.html": {
       "x": 1980,
-      "y": 55992,
+      "y": 56226,
       "w": 375,
       "h": 3080,
       "page": "desktop",
@@ -1346,7 +1346,7 @@
     },
     "Mobile-Overview-Dark.dc.html": {
       "x": 2475,
-      "y": 55992,
+      "y": 56226,
       "w": 375,
       "h": 3447,
       "page": "desktop",
@@ -1354,7 +1354,7 @@
     },
     "Desktop-Login-TooManyTries.dc.html": {
       "x": 0,
-      "y": 60039,
+      "y": 60273,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1362,7 +1362,7 @@
     },
     "Desktop-Login-Closed.dc.html": {
       "x": 1560,
-      "y": 60039,
+      "y": 60273,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1370,7 +1370,7 @@
     },
     "Desktop-Login-TooManyTries-Dark.dc.html": {
       "x": 3120,
-      "y": 60039,
+      "y": 60273,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1378,7 +1378,7 @@
     },
     "Desktop-Login-TooManyTries-TR.dc.html": {
       "x": 4680,
-      "y": 60039,
+      "y": 60273,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1386,7 +1386,7 @@
     },
     "Mobile-Login-TooManyTries.dc.html": {
       "x": 6240,
-      "y": 60039,
+      "y": 60273,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1394,7 +1394,7 @@
     },
     "Mobile-Login-Closed.dc.html": {
       "x": 6735,
-      "y": 60039,
+      "y": 60273,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1402,7 +1402,7 @@
     },
     "Desktop-SetPassword-Default.dc.html": {
       "x": 0,
-      "y": 61539,
+      "y": 61773,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1410,7 +1410,7 @@
     },
     "Desktop-SetPassword-LinkUsed.dc.html": {
       "x": 1560,
-      "y": 61539,
+      "y": 61773,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1418,7 +1418,7 @@
     },
     "Desktop-SetPassword-LinkExpired.dc.html": {
       "x": 3120,
-      "y": 61539,
+      "y": 61773,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1426,7 +1426,7 @@
     },
     "Desktop-SetPassword-Dark.dc.html": {
       "x": 4680,
-      "y": 61539,
+      "y": 61773,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1434,7 +1434,7 @@
     },
     "Mobile-SetPassword-Default.dc.html": {
       "x": 6240,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1442,7 +1442,7 @@
     },
     "Mobile-SetPassword-Default-TR.dc.html": {
       "x": 6735,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1450,7 +1450,7 @@
     },
     "Mobile-SetPassword-TooShort.dc.html": {
       "x": 7230,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1458,7 +1458,7 @@
     },
     "Mobile-SetPassword-NoMatch.dc.html": {
       "x": 7725,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1466,7 +1466,7 @@
     },
     "Mobile-SetPassword-Busy.dc.html": {
       "x": 8220,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1474,7 +1474,7 @@
     },
     "Mobile-SetPassword-TooManyTries.dc.html": {
       "x": 8715,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1482,7 +1482,7 @@
     },
     "Mobile-SetPassword-LinkUsed.dc.html": {
       "x": 9210,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1490,7 +1490,7 @@
     },
     "Mobile-SetPassword-LinkExpired.dc.html": {
       "x": 9705,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1498,7 +1498,7 @@
     },
     "Mobile-SetPassword-Dark.dc.html": {
       "x": 10200,
-      "y": 61539,
+      "y": 61773,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1506,7 +1506,7 @@
     },
     "Desktop-Header-AccountMenu.dc.html": {
       "x": 0,
-      "y": 63039,
+      "y": 63273,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1514,7 +1514,7 @@
     },
     "Desktop-Header-AccountMenu-TR.dc.html": {
       "x": 1560,
-      "y": 63039,
+      "y": 63273,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1522,7 +1522,7 @@
     },
     "Desktop-ChangePassword-Default.dc.html": {
       "x": 3120,
-      "y": 63039,
+      "y": 63273,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1530,7 +1530,7 @@
     },
     "Desktop-ChangePassword-Default-TR.dc.html": {
       "x": 4680,
-      "y": 63039,
+      "y": 63273,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1538,7 +1538,7 @@
     },
     "Desktop-ChangePassword-States.dc.html": {
       "x": 6240,
-      "y": 63039,
+      "y": 63273,
       "w": 1440,
       "h": 1088,
       "page": "desktop",
@@ -1546,7 +1546,7 @@
     },
     "Desktop-ChangePassword-Success.dc.html": {
       "x": 7800,
-      "y": 63039,
+      "y": 63273,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1554,7 +1554,7 @@
     },
     "Mobile-Overview-Menu-Account.dc.html": {
       "x": 9360,
-      "y": 63039,
+      "y": 63273,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1562,7 +1562,7 @@
     },
     "Mobile-ChangePassword-Default.dc.html": {
       "x": 9855,
-      "y": 63039,
+      "y": 63273,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1570,7 +1570,7 @@
     },
     "Mobile-ChangePassword-Wrong.dc.html": {
       "x": 10350,
-      "y": 63039,
+      "y": 63273,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1578,7 +1578,7 @@
     },
     "Desktop-Admins-List.dc.html": {
       "x": 0,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1586,7 +1586,7 @@
     },
     "Desktop-Admins-List-TR.dc.html": {
       "x": 1560,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1594,7 +1594,7 @@
     },
     "Desktop-Admins-SetupLink.dc.html": {
       "x": 3120,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1602,7 +1602,7 @@
     },
     "Desktop-Admins-SetupLink-TR.dc.html": {
       "x": 4680,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1610,7 +1610,7 @@
     },
     "Desktop-Admins-ConfirmNewLink.dc.html": {
       "x": 6240,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1618,7 +1618,7 @@
     },
     "Desktop-Admins-ConfirmClose.dc.html": {
       "x": 7800,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1626,7 +1626,7 @@
     },
     "Desktop-Admins-Closed.dc.html": {
       "x": 9360,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1634,7 +1634,7 @@
     },
     "Desktop-Admins-ConfirmOpen.dc.html": {
       "x": 10920,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1642,7 +1642,7 @@
     },
     "Desktop-Admins-ActionFailed.dc.html": {
       "x": 12480,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1650,7 +1650,7 @@
     },
     "Desktop-Admins-NotAllowed.dc.html": {
       "x": 14040,
-      "y": 64727,
+      "y": 64961,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1658,7 +1658,7 @@
     },
     "Desktop-ChangeHistory-People.dc.html": {
       "x": 0,
-      "y": 66346,
+      "y": 66580,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1666,7 +1666,7 @@
     },
     "Desktop-ChangeHistory-PersonFilter-TR.dc.html": {
       "x": 1560,
-      "y": 66346,
+      "y": 66580,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1674,7 +1674,7 @@
     },
     "Desktop-ChangeHistory-PersonFilter.dc.html": {
       "x": 3120,
-      "y": 66346,
+      "y": 66580,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1682,7 +1682,7 @@
     },
     "Desktop-ChangeHistory-SignIns.dc.html": {
       "x": 4680,
-      "y": 66346,
+      "y": 66580,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1690,7 +1690,7 @@
     },
     "Desktop-ChangeHistory-AdminActions.dc.html": {
       "x": 6240,
-      "y": 66346,
+      "y": 66580,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1698,7 +1698,7 @@
     },
     "Desktop-ChangeHistory-NoMatchPerson.dc.html": {
       "x": 7800,
-      "y": 66346,
+      "y": 66580,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1706,7 +1706,7 @@
     },
     "Desktop-SignIn2-Default.dc.html": {
       "x": 0,
-      "y": 67965,
+      "y": 68199,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1714,7 +1714,7 @@
     },
     "Desktop-SignIn2-WrongCode.dc.html": {
       "x": 1560,
-      "y": 67965,
+      "y": 68199,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1722,7 +1722,7 @@
     },
     "Desktop-SignIn2-WrongCode-TR.dc.html": {
       "x": 3120,
-      "y": 67965,
+      "y": 68199,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1730,7 +1730,7 @@
     },
     "Desktop-SignIn2-RecoveryCode.dc.html": {
       "x": 4680,
-      "y": 67965,
+      "y": 68199,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1738,7 +1738,7 @@
     },
     "Desktop-SignIn2-States.dc.html": {
       "x": 6240,
-      "y": 67965,
+      "y": 68199,
       "w": 1440,
       "h": 918,
       "page": "desktop",
@@ -1746,7 +1746,7 @@
     },
     "Desktop-SignIn2-Dark.dc.html": {
       "x": 7800,
-      "y": 67965,
+      "y": 68199,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1754,7 +1754,7 @@
     },
     "Mobile-SignIn2-Default.dc.html": {
       "x": 9360,
-      "y": 67965,
+      "y": 68199,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1762,7 +1762,7 @@
     },
     "Mobile-SignIn2-Default-TR.dc.html": {
       "x": 9855,
-      "y": 67965,
+      "y": 68199,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1770,7 +1770,7 @@
     },
     "Mobile-SignIn2-WrongCode.dc.html": {
       "x": 10350,
-      "y": 67965,
+      "y": 68199,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1778,7 +1778,7 @@
     },
     "Mobile-SignIn2-RecoveryCode.dc.html": {
       "x": 10845,
-      "y": 67965,
+      "y": 68199,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1786,7 +1786,7 @@
     },
     "Mobile-SignIn2-Dark.dc.html": {
       "x": 11340,
-      "y": 67965,
+      "y": 68199,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1794,7 +1794,7 @@
     },
     "Desktop-TwoStepSetup-Scan.dc.html": {
       "x": 0,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1802,7 +1802,7 @@
     },
     "Desktop-TwoStepSetup-Scan-TR.dc.html": {
       "x": 1560,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1810,7 +1810,7 @@
     },
     "Desktop-TwoStepSetup-Confirm.dc.html": {
       "x": 3120,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1818,7 +1818,7 @@
     },
     "Desktop-TwoStepSetup-Codes.dc.html": {
       "x": 4680,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1826,7 +1826,7 @@
     },
     "Desktop-TwoStepSetup-Codes-TR.dc.html": {
       "x": 6240,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1834,7 +1834,7 @@
     },
     "Desktop-TwoStepSetup-States.dc.html": {
       "x": 7800,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1842,7 +1842,7 @@
     },
     "Desktop-TwoStepSetup-Dark.dc.html": {
       "x": 9360,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1850,7 +1850,7 @@
     },
     "Desktop-TwoStepSetup-Codes-Dark.dc.html": {
       "x": 10920,
-      "y": 69483,
+      "y": 69717,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1858,7 +1858,7 @@
     },
     "Mobile-TwoStepSetup-Scan.dc.html": {
       "x": 12480,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1866,7 +1866,7 @@
     },
     "Mobile-TwoStepSetup-Scan-Copied.dc.html": {
       "x": 12975,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1874,7 +1874,7 @@
     },
     "Mobile-TwoStepSetup-Confirm.dc.html": {
       "x": 13470,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1882,7 +1882,7 @@
     },
     "Mobile-TwoStepSetup-Confirm-Wrong.dc.html": {
       "x": 13965,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1890,7 +1890,7 @@
     },
     "Mobile-TwoStepSetup-Codes.dc.html": {
       "x": 14460,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 895,
       "page": "desktop",
@@ -1898,7 +1898,7 @@
     },
     "Mobile-TwoStepSetup-Codes-Saved.dc.html": {
       "x": 14955,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 895,
       "page": "desktop",
@@ -1906,7 +1906,7 @@
     },
     "Mobile-TwoStepSetup-Dark.dc.html": {
       "x": 15450,
-      "y": 69483,
+      "y": 69717,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -1914,7 +1914,7 @@
     },
     "Desktop-Admins-TwoStep-List.dc.html": {
       "x": 0,
-      "y": 70983,
+      "y": 71217,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1922,7 +1922,7 @@
     },
     "Desktop-Admins-TwoStep-List-TR.dc.html": {
       "x": 1560,
-      "y": 70983,
+      "y": 71217,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1930,7 +1930,7 @@
     },
     "Desktop-Admins-TwoStep-ConfirmReset.dc.html": {
       "x": 3120,
-      "y": 70983,
+      "y": 71217,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1938,7 +1938,7 @@
     },
     "Desktop-Admins-TwoStep-ConfirmReset-TR.dc.html": {
       "x": 4680,
-      "y": 70983,
+      "y": 71217,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1946,7 +1946,7 @@
     },
     "Desktop-Admins-TwoStep-ResetDone.dc.html": {
       "x": 6240,
-      "y": 70983,
+      "y": 71217,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1954,7 +1954,7 @@
     },
     "Desktop-Admins-TwoStep-ResetFailed.dc.html": {
       "x": 7800,
-      "y": 70983,
+      "y": 71217,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -1962,7 +1962,7 @@
     },
     "Desktop-Header-AccountMenu-TwoStep.dc.html": {
       "x": 0,
-      "y": 72602,
+      "y": 72836,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1970,7 +1970,7 @@
     },
     "Desktop-Header-AccountMenu-TwoStep-TR.dc.html": {
       "x": 1560,
-      "y": 72602,
+      "y": 72836,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1978,7 +1978,7 @@
     },
     "Desktop-TwoStepDialog-Default.dc.html": {
       "x": 3120,
-      "y": 72602,
+      "y": 72836,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -1986,7 +1986,7 @@
     },
     "Desktop-TwoStepDialog-MenuAndDialog-TR.dc.html": {
       "x": 4680,
-      "y": 72602,
+      "y": 72836,
       "w": 1440,
       "h": 900,
       "page": "desktop",
@@ -1994,7 +1994,7 @@
     },
     "Desktop-TwoStepDialog-States.dc.html": {
       "x": 6240,
-      "y": 72602,
+      "y": 72836,
       "w": 1440,
       "h": 997,
       "page": "desktop",
@@ -2002,7 +2002,7 @@
     },
     "Desktop-TwoStepDialog-NewCodes.dc.html": {
       "x": 7800,
-      "y": 72602,
+      "y": 72836,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2010,7 +2010,7 @@
     },
     "Mobile-Overview-Menu-Account-TwoStep.dc.html": {
       "x": 9360,
-      "y": 72602,
+      "y": 72836,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2018,7 +2018,7 @@
     },
     "Mobile-TwoStepDialog-Default.dc.html": {
       "x": 9855,
-      "y": 72602,
+      "y": 72836,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2026,7 +2026,7 @@
     },
     "Mobile-TwoStepDialog-Confirm.dc.html": {
       "x": 10350,
-      "y": 72602,
+      "y": 72836,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2034,7 +2034,7 @@
     },
     "Mobile-TwoStepDialog-NewCodes.dc.html": {
       "x": 10845,
-      "y": 72602,
+      "y": 72836,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2042,7 +2042,7 @@
     },
     "Desktop-ChangeHistory-UserPageOpened.dc.html": {
       "x": 0,
-      "y": 74199,
+      "y": 74433,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2050,7 +2050,7 @@
     },
     "Desktop-ChangeHistory-KindFilter-UserPage.dc.html": {
       "x": 1560,
-      "y": 74199,
+      "y": 74433,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2058,7 +2058,7 @@
     },
     "Desktop-DeletionRequests-List.dc.html": {
       "x": 0,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2066,7 +2066,7 @@
     },
     "Desktop-DeletionRequests-List-TR.dc.html": {
       "x": 1560,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2074,7 +2074,7 @@
     },
     "Desktop-DeletionRequests-List-Dark.dc.html": {
       "x": 3120,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2082,7 +2082,7 @@
     },
     "Desktop-DeletionRequests-Pending.dc.html": {
       "x": 4680,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2090,7 +2090,7 @@
     },
     "Desktop-DeletionRequests-Loading.dc.html": {
       "x": 6240,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2098,7 +2098,7 @@
     },
     "Desktop-DeletionRequests-Empty.dc.html": {
       "x": 7800,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2106,7 +2106,7 @@
     },
     "Desktop-DeletionRequests-NoMatch.dc.html": {
       "x": 9360,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2114,7 +2114,7 @@
     },
     "Desktop-DeletionRequests-Error.dc.html": {
       "x": 10920,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2122,7 +2122,7 @@
     },
     "Desktop-DeletionRequests-ReadOnly.dc.html": {
       "x": 12480,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2130,7 +2130,7 @@
     },
     "Desktop-DeletionRequests-ReadOnly-TR.dc.html": {
       "x": 14040,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2138,7 +2138,7 @@
     },
     "Desktop-DeletionRequests-NewRequest.dc.html": {
       "x": 15600,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2146,7 +2146,7 @@
     },
     "Desktop-DeletionRequests-NewRequest-TR.dc.html": {
       "x": 17160,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2154,7 +2154,7 @@
     },
     "Desktop-DeletionRequests-NewRequest-States.dc.html": {
       "x": 18720,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 860,
       "page": "desktop",
@@ -2162,7 +2162,7 @@
     },
     "Desktop-DeletionRequests-NewRequest-Saved.dc.html": {
       "x": 20280,
-      "y": 75818,
+      "y": 76052,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2170,7 +2170,7 @@
     },
     "Desktop-DeletionRequests-Reject.dc.html": {
       "x": 0,
-      "y": 77470,
+      "y": 77704,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2178,7 +2178,7 @@
     },
     "Desktop-DeletionRequests-Reject-TR.dc.html": {
       "x": 1560,
-      "y": 77470,
+      "y": 77704,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2186,7 +2186,7 @@
     },
     "Desktop-DeletionRequests-Reject-States.dc.html": {
       "x": 3120,
-      "y": 77470,
+      "y": 77704,
       "w": 1440,
       "h": 1284,
       "page": "desktop",
@@ -2194,7 +2194,7 @@
     },
     "Desktop-DeletionRequests-Rejected.dc.html": {
       "x": 4680,
-      "y": 77470,
+      "y": 77704,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2202,7 +2202,7 @@
     },
     "Desktop-User360-DeleteUser-Default.dc.html": {
       "x": 0,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2210,7 +2210,7 @@
     },
     "Desktop-User360-DeleteUser-Default-TR.dc.html": {
       "x": 1560,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2218,7 +2218,7 @@
     },
     "Desktop-User360-DeleteUser-WithNumber.dc.html": {
       "x": 3120,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2226,7 +2226,7 @@
     },
     "Desktop-User360-DeleteUser-FieldErrors.dc.html": {
       "x": 4680,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2234,7 +2234,7 @@
     },
     "Desktop-User360-DeleteUser-NumberRefused.dc.html": {
       "x": 6240,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2242,7 +2242,7 @@
     },
     "Desktop-User360-DeleteUser-Busy.dc.html": {
       "x": 7800,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2250,7 +2250,7 @@
     },
     "Desktop-User360-DeleteUser-Result.dc.html": {
       "x": 9360,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2258,7 +2258,7 @@
     },
     "Desktop-User360-DeleteUser-Result-TR.dc.html": {
       "x": 10920,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2266,7 +2266,7 @@
     },
     "Desktop-User360-DeleteUser-Failed.dc.html": {
       "x": 12480,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2274,7 +2274,7 @@
     },
     "Desktop-User360-DeleteUser-Dark.dc.html": {
       "x": 14040,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2282,7 +2282,7 @@
     },
     "Desktop-User360-DeleteUser-ReadOnly.dc.html": {
       "x": 15600,
-      "y": 79354,
+      "y": 79588,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2290,7 +2290,7 @@
     },
     "Mobile-User360-DeleteUser-Default.dc.html": {
       "x": 17160,
-      "y": 79354,
+      "y": 79588,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2298,7 +2298,7 @@
     },
     "Mobile-User360-DeleteUser-FieldErrors.dc.html": {
       "x": 17655,
-      "y": 79354,
+      "y": 79588,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2306,7 +2306,7 @@
     },
     "Mobile-User360-DeleteUser-Failed.dc.html": {
       "x": 18150,
-      "y": 79354,
+      "y": 79588,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2314,11 +2314,163 @@
     },
     "Mobile-User360-DeleteUser-Result.dc.html": {
       "x": 18645,
-      "y": 79354,
+      "y": 79588,
       "w": 375,
       "h": 812,
       "page": "desktop",
       "title": "Delete user · 375 · result"
+    },
+    "Desktop-AppVersions-macOS-Soft.dc.html": {
+      "x": 0,
+      "y": 81207,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "macOS · no macOS row (uses iOS), with the recommended update"
+    },
+    "Desktop-AppVersions-macOS-OwnRow.dc.html": {
+      "x": 1560,
+      "y": 81207,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "macOS · own macOS row saved"
+    },
+    "Desktop-AppVersions-macOS-SoftError.dc.html": {
+      "x": 3120,
+      "y": 81207,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "macOS · recommended update with a name but no code"
+    },
+    "Desktop-Failures-Press.dc.html": {
+      "x": 0,
+      "y": 82793,
+      "w": 1440,
+      "h": 1630,
+      "page": "desktop",
+      "title": "Connect failures · press state on each row"
+    },
+    "Desktop-Failures-Press-Loading.dc.html": {
+      "x": 1560,
+      "y": 82793,
+      "w": 1440,
+      "h": 1445,
+      "page": "desktop",
+      "title": "Connect failures · table loading"
+    },
+    "Desktop-Failures-Press-Empty.dc.html": {
+      "x": 3120,
+      "y": 82793,
+      "w": 1440,
+      "h": 1389,
+      "page": "desktop",
+      "title": "Connect failures · no rows in the window"
+    },
+    "Desktop-Failures-Press-Error.dc.html": {
+      "x": 4680,
+      "y": 82793,
+      "w": 1440,
+      "h": 1389,
+      "page": "desktop",
+      "title": "Connect failures · table could not load"
+    },
+    "Tablet-Failures-Press.dc.html": {
+      "x": 6240,
+      "y": 82793,
+      "w": 1024,
+      "h": 1648,
+      "page": "desktop",
+      "title": "Connect failures · 1024 · press state"
+    },
+    "Mobile-Failures-Press.dc.html": {
+      "x": 7384,
+      "y": 82793,
+      "w": 375,
+      "h": 2744,
+      "page": "desktop",
+      "title": "Connect failures · 375 · press state"
+    },
+    "Desktop-Support-Closed.dc.html": {
+      "x": 0,
+      "y": 86137,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "Support · filter Closed · a closed ticket"
+    },
+    "Desktop-Support-Closed-All.dc.html": {
+      "x": 1560,
+      "y": 86137,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "Support · filter All · state chip on each row"
+    },
+    "Desktop-Support-JustClosed.dc.html": {
+      "x": 3120,
+      "y": 86137,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "Support · right after Close ticket (toast)"
+    },
+    "Tablet-Support-Closed.dc.html": {
+      "x": 4680,
+      "y": 86137,
+      "w": 1024,
+      "h": 1065,
+      "page": "desktop",
+      "title": "Support · 1024 · filter All, a closed ticket with no answer"
+    },
+    "Mobile-Support-Closed-List.dc.html": {
+      "x": 5824,
+      "y": 86137,
+      "w": 375,
+      "h": 653,
+      "page": "desktop",
+      "title": "Support · 375 · filter Closed"
+    },
+    "Mobile-Support-Closed-Ticket.dc.html": {
+      "x": 6319,
+      "y": 86137,
+      "w": 375,
+      "h": 766,
+      "page": "desktop",
+      "title": "Support · 375 · a closed ticket"
+    },
+    "Desktop-User360-Support-States.dc.html": {
+      "x": 0,
+      "y": 87802,
+      "w": 1440,
+      "h": 986,
+      "page": "desktop",
+      "title": "User 360 · Support · Open, Answered, Closed"
+    },
+    "Mobile-User360-Support-States.dc.html": {
+      "x": 1560,
+      "y": 87802,
+      "w": 375,
+      "h": 2107,
+      "page": "desktop",
+      "title": "User 360 · 375 · Support · Open, Answered, Closed"
+    },
+    "Desktop-ReachRules-Reason.dc.html": {
+      "x": 0,
+      "y": 90509,
+      "w": 1440,
+      "h": 1233,
+      "page": "desktop",
+      "title": "Reachability rules · reason in Switch history"
+    },
+    "Mobile-ReachRules-Reason.dc.html": {
+      "x": 1560,
+      "y": 90509,
+      "w": 375,
+      "h": 2584,
+      "page": "desktop",
+      "title": "Reachability rules · 375 · reason in Switch history"
     }
   },
   "order": [
@@ -2609,12 +2761,31 @@
     "Mobile-User360-DeleteUser-Default.dc.html",
     "Mobile-User360-DeleteUser-FieldErrors.dc.html",
     "Mobile-User360-DeleteUser-Failed.dc.html",
-    "Mobile-User360-DeleteUser-Result.dc.html"
+    "Mobile-User360-DeleteUser-Result.dc.html",
+    "Desktop-AppVersions-macOS-Soft.dc.html",
+    "Desktop-AppVersions-macOS-OwnRow.dc.html",
+    "Desktop-AppVersions-macOS-SoftError.dc.html",
+    "Desktop-Failures-Press.dc.html",
+    "Desktop-Failures-Press-Loading.dc.html",
+    "Desktop-Failures-Press-Empty.dc.html",
+    "Desktop-Failures-Press-Error.dc.html",
+    "Tablet-Failures-Press.dc.html",
+    "Mobile-Failures-Press.dc.html",
+    "Desktop-Support-Closed.dc.html",
+    "Desktop-Support-Closed-All.dc.html",
+    "Desktop-Support-JustClosed.dc.html",
+    "Tablet-Support-Closed.dc.html",
+    "Mobile-Support-Closed-List.dc.html",
+    "Mobile-Support-Closed-Ticket.dc.html",
+    "Desktop-User360-Support-States.dc.html",
+    "Mobile-User360-Support-States.dc.html",
+    "Desktop-ReachRules-Reason.dc.html",
+    "Mobile-ReachRules-Reason.dc.html"
   ],
   "notes": {
     "desktop-LiveLoginandshell-0": {
       "x": 0,
-      "y": 2435,
+      "y": 2669,
       "text": "VPN-703 row 43. Name and logo from env. Neutral here; the brand layer (main button, ring, backdrop) is on a private page. “Admin Login” and the e-mail icon go: the field is a username. One error text for both fields (it does not say which one is wrong).",
       "w": 640,
       "page": "desktop",
@@ -2623,7 +2794,7 @@
     },
     "desktop-LiveLoginandshell-1": {
       "x": 6240,
-      "y": 2347,
+      "y": 2581,
       "text": "Narrow only. Menu opens the sidebar as a drawer (300 px, 44 px items). Language and theme move from the header into the drawer foot.",
       "w": 375,
       "page": "desktop",
@@ -2632,7 +2803,7 @@
     },
     "desktop-LiveLoginandshell": {
       "x": 0,
-      "y": 1383,
+      "y": 1617,
       "text": "Live · Login and shell",
       "kind": "title1",
       "maxW": 6615,
@@ -2640,7 +2811,7 @@
     },
     "desktop-LiveUsers-3": {
       "x": 0,
-      "y": 4021,
+      "y": 4255,
       "text": "VPN-703 rows 1–2. E-mails and ids are masked in design files; the panel shows them in full. Delete moves to the row menu with a confirm step (same dialog as User 360).",
       "w": 640,
       "page": "desktop",
@@ -2649,7 +2820,7 @@
     },
     "desktop-LiveUsers-4": {
       "x": 3120,
-      "y": 4021,
+      "y": 4255,
       "text": "Row menu “Send push…” and “Delete user…” open the same dialogs as User 360.",
       "w": 640,
       "page": "desktop",
@@ -2658,7 +2829,7 @@
     },
     "desktop-LiveUsers": {
       "x": 0,
-      "y": 2883,
+      "y": 3117,
       "text": "Live · Users",
       "kind": "title1",
       "maxW": 6120,
@@ -2666,7 +2837,7 @@
     },
     "desktop-LiveUser360-6": {
       "x": 0,
-      "y": 5607,
+      "y": 5841,
       "text": "Summary column + one tab per history; each tab loads when opened. User ids, e-mails and device ids are always masked in designs.",
       "w": 640,
       "page": "desktop",
@@ -2675,7 +2846,7 @@
     },
     "desktop-LiveUser360": {
       "x": 0,
-      "y": 4469,
+      "y": 4703,
       "text": "Live · User 360",
       "kind": "title1",
       "maxW": 12360,
@@ -2683,7 +2854,7 @@
     },
     "desktop-LiveSupport-8": {
       "x": 0,
-      "y": 7193,
+      "y": 7427,
       "text": "The red context line links the complaint to known problems (country below 99 %, unreachable server), so the reply needs no second page.",
       "w": 640,
       "page": "desktop",
@@ -2692,7 +2863,7 @@
     },
     "desktop-LiveSupport": {
       "x": 0,
-      "y": 6055,
+      "y": 6289,
       "text": "Live · Support",
       "kind": "title1",
       "maxW": 6120,
@@ -2700,7 +2871,7 @@
     },
     "desktop-LiveUsersSupportNotifications-10": {
       "x": 0,
-      "y": 8893,
+      "y": 9127,
       "text": "VPN-703 row 28. Scheduled rules, stats, placements and audience preview stay. Broadcast left the panel (board 2026-11-25): a one-time rule (“Once”) does the job. Create and edit use one form (sheet). Run now and Delete get a confirm step. The assistant (AI rule chat) opens from the form.",
       "w": 640,
       "page": "desktop",
@@ -2709,7 +2880,7 @@
     },
     "desktop-LiveUsersSupportNotifications-11": {
       "x": 3120,
-      "y": 8893,
+      "y": 9127,
       "text": "The assistant (AI rule chat) opens from the rule form. It proposes fields; only the ticked ones go into the form.",
       "w": 640,
       "page": "desktop",
@@ -2718,7 +2889,7 @@
     },
     "desktop-LiveUsersSupportNotifications": {
       "x": 0,
-      "y": 7641,
+      "y": 7875,
       "text": "Live · Users & Support › Notifications",
       "kind": "title1",
       "maxW": 12360,
@@ -2726,7 +2897,7 @@
     },
     "desktop-LiveAnalyticsAppreports-13": {
       "x": 0,
-      "y": 11048,
+      "y": 11282,
       "text": "VPN-703 row 8. The app version filter moved here from the old dashboard (it changed only 3 cards there). Ad wall reports are left out by default.",
       "w": 640,
       "page": "desktop",
@@ -2735,7 +2906,7 @@
     },
     "desktop-LiveAnalyticsAppreports": {
       "x": 0,
-      "y": 9341,
+      "y": 9575,
       "text": "Live · Analytics › App reports",
       "kind": "title1",
       "maxW": 3000,
@@ -2743,7 +2914,7 @@
     },
     "desktop-LiveAnalyticsConnectfailures-15": {
       "x": 0,
-      "y": 13084,
+      "y": 13318,
       "text": "VPN-703 row 14. Per rung try, so the banner says how to read it. Per server: Server 360 › Connect results. Per country: Country 360 › Connect outcomes.",
       "w": 640,
       "page": "desktop",
@@ -2752,7 +2923,7 @@
     },
     "desktop-LiveAnalyticsConnectfailures": {
       "x": 0,
-      "y": 11496,
+      "y": 11730,
       "text": "Live · Analytics › Connect failures",
       "kind": "title1",
       "maxW": 1440,
@@ -2760,7 +2931,7 @@
     },
     "desktop-LiveAnalyticsConnecttimebybuild-17": {
       "x": 0,
-      "y": 14670,
+      "y": 14904,
       "text": "VPN-703 row 13 (was on the Ladder page). First rung and rescued times are drawn apart (VPN-206).",
       "w": 640,
       "page": "desktop",
@@ -2769,7 +2940,7 @@
     },
     "desktop-LiveAnalyticsConnecttimebybuild": {
       "x": 0,
-      "y": 13532,
+      "y": 13766,
       "text": "Live · Analytics › Connect time by build",
       "kind": "title1",
       "maxW": 3000,
@@ -2777,7 +2948,7 @@
     },
     "desktop-LiveAnalyticsUsageprotocols-19": {
       "x": 0,
-      "y": 16826,
+      "y": 17060,
       "text": "VPN-703 row 31. Server connections show the Partial state. Credential leases stay a shadow card until a policy is chosen.",
       "w": 640,
       "page": "desktop",
@@ -2786,7 +2957,7 @@
     },
     "desktop-LiveAnalyticsUsageprotocols": {
       "x": 0,
-      "y": 15118,
+      "y": 15352,
       "text": "Live · Analytics › Usage & protocols",
       "kind": "title1",
       "maxW": 1440,
@@ -2794,7 +2965,7 @@
     },
     "desktop-LiveAnalyticsAds-21": {
       "x": 0,
-      "y": 18519,
+      "y": 18753,
       "text": "VPN-703 row 9. User ids are masked.",
       "w": 640,
       "page": "desktop",
@@ -2803,7 +2974,7 @@
     },
     "desktop-LiveAnalyticsAds": {
       "x": 0,
-      "y": 17274,
+      "y": 17508,
       "text": "Live · Analytics › Ads",
       "kind": "title1",
       "maxW": 3000,
@@ -2811,7 +2982,7 @@
     },
     "desktop-LiveSystemChangehistory-23": {
       "x": 0,
-      "y": 20105,
+      "y": 20339,
       "text": "VPN-703 row 30 (audit log). Same data as the Change history cards on Server 360, App server list and Country 360. Filters: object, action (new in the UI), before date. Paging by time: Newest / Load older.",
       "w": 640,
       "page": "desktop",
@@ -2820,7 +2991,7 @@
     },
     "desktop-LiveSystemChangehistory": {
       "x": 0,
-      "y": 18967,
+      "y": 19201,
       "text": "Live · System › Change history",
       "kind": "title1",
       "maxW": 3000,
@@ -2828,7 +2999,7 @@
     },
     "desktop-LiveSystemAppversionsroutes-25": {
       "x": 0,
-      "y": 21795,
+      "y": 22029,
       "text": "VPN-703 row 23. Was a sheet in the header; now a System page. Fields are the ones the backend has: latest, minimum (hard), recommended (soft, iOS), old app alert (iOS), CIDR routes (iOS; macOS uses iOS until saved).",
       "w": 640,
       "page": "desktop",
@@ -2837,7 +3008,7 @@
     },
     "desktop-LiveSystemAppversionsroutes-26": {
       "x": 3120,
-      "y": 21691,
+      "y": 21925,
       "text": "macOS shows the fallback state: no own row, so the Mac app follows iOS. Text is from the panel i18n (appSettings.macos).",
       "w": 640,
       "page": "desktop",
@@ -2846,7 +3017,7 @@
     },
     "desktop-LiveSystemAppversionsroutes": {
       "x": 0,
-      "y": 20553,
+      "y": 20787,
       "text": "Live · System › App versions & routes",
       "kind": "title1",
       "maxW": 7680,
@@ -2854,7 +3025,7 @@
     },
     "desktop-LiveSystemReachabilityrules-28": {
       "x": 0,
-      "y": 23689,
+      "y": 23923,
       "text": "VPN-703 row 26 (rule settings). Only the switches can change. The thresholds are written as sentences and marked “Fixed in code”. Steer mode Off / Shadow / On is shown as a control: today the panel only displays it (P1.2 decides).",
       "w": 640,
       "page": "desktop",
@@ -2863,7 +3034,7 @@
     },
     "desktop-LiveSystemReachabilityrules-29": {
       "x": 3120,
-      "y": 23689,
+      "y": 23923,
       "text": "Live probes on / off saves at once without a confirm: it changes only how fast pairs clear.",
       "w": 640,
       "page": "desktop",
@@ -2872,7 +3043,7 @@
     },
     "desktop-LiveSystemReachabilityrules": {
       "x": 0,
-      "y": 22304,
+      "y": 22538,
       "text": "Live · System › Reachability rules",
       "kind": "title1",
       "maxW": 4560,
@@ -2880,7 +3051,7 @@
     },
     "desktop-LiveSystemAPIresponsetime-31": {
       "x": 0,
-      "y": 25508,
+      "y": 25742,
       "text": "VPN-703 row 39. Moved from the Overview. Data: average, lowest, highest and count per endpoint group per hour. No p95 and no target exist yet (proposals).",
       "w": 640,
       "page": "desktop",
@@ -2889,7 +3060,7 @@
     },
     "desktop-LiveSystemAPIresponsetime": {
       "x": 0,
-      "y": 24137,
+      "y": 24371,
       "text": "Live · System › API response time",
       "kind": "title1",
       "maxW": 3000,
@@ -2897,7 +3068,7 @@
     },
     "desktop-LiveMobile375User360-33": {
       "x": 0,
-      "y": 28480,
+      "y": 28714,
       "text": "375: the actions stay as buttons under the user (no hidden menu). Language rule (VPN-1837, approved 2026-12-16): if the labels do not fit one row (TR), the row wraps; the destructive action takes the full second row; order stays Saved, Send push…, Delete user…. Tabs scroll inside their row; the active tab is always in view. Tab content first, then the summary cards.",
       "w": 375,
       "page": "desktop",
@@ -2906,7 +3077,7 @@
     },
     "desktop-LiveMobile375User360-34": {
       "x": 2970,
-      "y": 26920,
+      "y": 27154,
       "text": "Forms with more than one field open as a full-width bottom sheet at 375. Confirm steps stay a dialog, 343 px wide.",
       "w": 375,
       "page": "desktop",
@@ -2915,7 +3086,7 @@
     },
     "desktop-LiveMobile375User360": {
       "x": 0,
-      "y": 25956,
+      "y": 26190,
       "text": "Live · Mobile 375 · User 360",
       "kind": "title1",
       "maxW": 3840,
@@ -2923,7 +3094,7 @@
     },
     "desktop-LiveMobile375Support-36": {
       "x": 0,
-      "y": 29853,
+      "y": 30087,
       "text": "375: the list and the ticket are two screens. A row opens the ticket; \"Tickets\" goes back. Search full width + one Filters button (sheet).",
       "w": 375,
       "page": "desktop",
@@ -2932,7 +3103,7 @@
     },
     "desktop-LiveMobile375Support-37": {
       "x": 495,
-      "y": 29930,
+      "y": 30164,
       "text": "Narrow only: the ticket as its own screen. The red context line stays above the message, as at 1440.",
       "w": 375,
       "page": "desktop",
@@ -2941,7 +3112,7 @@
     },
     "desktop-LiveMobile375Support": {
       "x": 0,
-      "y": 28928,
+      "y": 29162,
       "text": "Live · Mobile 375 · Support",
       "kind": "title1",
       "maxW": 2355,
@@ -2949,7 +3120,7 @@
     },
     "desktop-ApprovednotbuiltOverview-39": {
       "x": 0,
-      "y": 32590,
+      "y": 32824,
       "text": "1440 × 900 shows the KPI strip and the top of the alert inbox and country list without scroll. No tile shows one overall success rate (board 2026-11-02).",
       "w": 640,
       "page": "desktop",
@@ -2958,7 +3129,7 @@
     },
     "desktop-ApprovednotbuiltOverview-40": {
       "x": 6240,
-      "y": 32586,
+      "y": 32820,
       "text": "One endpoint fails: only its card shows the error. The other cards stay usable.",
       "w": 640,
       "page": "desktop",
@@ -2967,7 +3138,7 @@
     },
     "desktop-ApprovednotbuiltOverview": {
       "x": 0,
-      "y": 31090,
+      "y": 31324,
       "text": "Approved, not built · Overview",
       "kind": "title1",
       "maxW": 9240,
@@ -2975,7 +3146,7 @@
     },
     "desktop-ApprovednotbuiltServer360-42": {
       "x": 0,
-      "y": 34582,
+      "y": 34816,
       "text": "The brief's Node 360 (UI word: Server). Tabs load when opened (query budget). Users now vs a limit: P1.2 decides the limit; until then \"no limit set\".",
       "w": 640,
       "page": "desktop",
@@ -2984,7 +3155,7 @@
     },
     "desktop-ApprovednotbuiltServer360-43": {
       "x": 14040,
-      "y": 34176,
+      "y": 34410,
       "text": "Every destructive action ends with \"…\" and opens a confirm step.",
       "w": 640,
       "page": "desktop",
@@ -2993,7 +3164,7 @@
     },
     "desktop-ApprovednotbuiltServer360-44": {
       "x": 29640,
-      "y": 34176,
+      "y": 34410,
       "text": "Delete and Destroy are two steps on purpose: Delete removes the server from the panel; Destroy deletes the machine at the provider. Both ask to type the name.",
       "w": 640,
       "page": "desktop",
@@ -3002,7 +3173,7 @@
     },
     "desktop-ApprovednotbuiltServer360": {
       "x": 0,
-      "y": 33038,
+      "y": 33272,
       "text": "Approved, not built · Server 360",
       "kind": "title1",
       "maxW": 34200,
@@ -3010,7 +3181,7 @@
     },
     "desktop-ApprovednotbuiltCountry360-46": {
       "x": 0,
-      "y": 37111,
+      "y": 37345,
       "text": "Each section names its source. Sections 3–5 load when scrolled into view (query budget). Old places: Country Scoreboard (1), Ladder country row + walk + editor (2), Reachability (3), Domain Health country list (4), Audit log (5).",
       "w": 640,
       "page": "desktop",
@@ -3019,7 +3190,7 @@
     },
     "desktop-ApprovednotbuiltCountry360-47": {
       "x": 3120,
-      "y": 36545,
+      "y": 36779,
       "text": "The editor is a sheet without scrim: the outcomes and the walk stay readable next to it. No Country Restrictions page.",
       "w": 640,
       "page": "desktop",
@@ -3028,7 +3199,7 @@
     },
     "desktop-ApprovednotbuiltCountry360": {
       "x": 0,
-      "y": 35030,
+      "y": 35264,
       "text": "Approved, not built · Country 360",
       "kind": "title1",
       "maxW": 10800,
@@ -3036,7 +3207,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings-49": {
       "x": 0,
-      "y": 39576,
+      "y": 39810,
       "text": "VPN-870, approved 2026-11-17 (VPN-862 plan §6); build: VPN-925. One record per country: API hosts, connection order, app switches, and network rows. Off / Shadow / On per part. Record country = IP country that our server sees (then last IP country, store country, default).",
       "w": 640,
       "page": "desktop",
@@ -3045,7 +3216,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings-50": {
       "x": 4680,
-      "y": 38697,
+      "y": 38931,
       "text": "The record did not load: the whole tab shows the error with its id. The Evidence tab keeps working.",
       "w": 640,
       "page": "desktop",
@@ -3054,7 +3225,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings-51": {
       "x": 6240,
-      "y": 39576,
+      "y": 39810,
       "text": "Off and Shadow use the same dialog with their own text. Off = the part is not used (today's behaviour). Shadow = answers keep the current value; the server logs what the draft would serve.",
       "w": 640,
       "page": "desktop",
@@ -3063,7 +3234,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings-52": {
       "x": 7800,
-      "y": 39576,
+      "y": 39810,
       "text": "Turning a switch on again uses the same dialog (“Turn on”).",
       "w": 640,
       "page": "desktop",
@@ -3072,7 +3243,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings-53": {
       "x": 9360,
-      "y": 39576,
+      "y": 39810,
       "text": "Ban and Lift ban open the API domains confirms (Desktop-ApiDomains-ConfirmBan, -ConfirmLiftBan). Stop promoting uses this dialog.",
       "w": 640,
       "page": "desktop",
@@ -3081,7 +3252,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings-54": {
       "x": 14040,
-      "y": 40265,
+      "y": 40499,
       "text": "The publish refuses a list that leaves a country with a ban fewer than 3 usable hosts. Nothing is sent; the edit stays saved.",
       "w": 640,
       "page": "desktop",
@@ -3090,7 +3261,7 @@
     },
     "desktop-ApprovednotbuiltCountry360Countrysettings": {
       "x": 0,
-      "y": 37559,
+      "y": 37793,
       "text": "Approved, not built · Country 360 › Country settings",
       "kind": "title1",
       "maxW": 15480,
@@ -3098,7 +3269,7 @@
     },
     "desktop-ApprovednotbuiltAppserverlistloadbalancers-56": {
       "x": 0,
-      "y": 42258,
+      "y": 42492,
       "text": "Words for gate 2: Server = physical host, List item = row of the app's server list, Load balancer = group of servers behind one list item. Frankfurt load is visible; the logic is VPN-705.",
       "w": 640,
       "page": "desktop",
@@ -3107,7 +3278,7 @@
     },
     "desktop-ApprovednotbuiltAppserverlistloadbalancers-57": {
       "x": 12480,
-      "y": 42258,
+      "y": 42492,
       "text": "Fields as in the code today: name and servers. The pick rule is stated, so the operator knows why one member is full; changing it is VPN-705.",
       "w": 640,
       "page": "desktop",
@@ -3116,7 +3287,7 @@
     },
     "desktop-ApprovednotbuiltAppserverlistloadbalancers": {
       "x": 0,
-      "y": 40713,
+      "y": 40947,
       "text": "Approved, not built · App server list & load balancers",
       "kind": "title1",
       "maxW": 18600,
@@ -3124,7 +3295,7 @@
     },
     "desktop-ApprovednotbuiltCountries-59": {
       "x": 0,
-      "y": 43916,
+      "y": 44150,
       "text": "IR, RU and CN are full rows here (Overview shows them in one line). Too little data rows are grey and sort to the end of their group. No Country Restrictions page.",
       "w": 640,
       "page": "desktop",
@@ -3133,7 +3304,7 @@
     },
     "desktop-ApprovednotbuiltCountries-60": {
       "x": 6240,
-      "y": 43916,
+      "y": 44150,
       "text": "“? Terms” opens the same sheet on every page (VPN-703 row 42). Words follow the Ladder glossary §4.",
       "w": 640,
       "page": "desktop",
@@ -3142,7 +3313,7 @@
     },
     "desktop-ApprovednotbuiltCountries": {
       "x": 0,
-      "y": 42706,
+      "y": 42940,
       "text": "Approved, not built · Countries",
       "kind": "title1",
       "maxW": 7680,
@@ -3150,7 +3321,7 @@
     },
     "desktop-ApprovednotbuiltFleetServers-62": {
       "x": 0,
-      "y": 45705,
+      "y": 45939,
       "text": "Old \"VPNs\" page. Version drift, AWG generations and backup role are columns and cards here (VPN-703 rows 16, 17, 21, 35–37). The table scrolls inside its card, never the page.",
       "w": 640,
       "page": "desktop",
@@ -3159,7 +3330,7 @@
     },
     "desktop-ApprovednotbuiltFleetServers-63": {
       "x": 10920,
-      "y": 45705,
+      "y": 45939,
       "text": "Row menu “Restart services…” opens the same dialog as Server 360 · confirm restart all services.",
       "w": 640,
       "page": "desktop",
@@ -3168,7 +3339,7 @@
     },
     "desktop-ApprovednotbuiltFleetServers": {
       "x": 0,
-      "y": 44364,
+      "y": 44598,
       "text": "Approved, not built · Fleet › Servers",
       "kind": "title1",
       "maxW": 12360,
@@ -3176,7 +3347,7 @@
     },
     "desktop-ApprovednotbuiltFleetUptime-65": {
       "x": 0,
-      "y": 47395,
+      "y": 47629,
       "text": "Target 99.9 % per server per month (VPN-703 row 24). Breach alerts go to the Overview inbox when B5 exists; until then the tile says No data yet.",
       "w": 640,
       "page": "desktop",
@@ -3185,7 +3356,7 @@
     },
     "desktop-ApprovednotbuiltFleetUptime": {
       "x": 0,
-      "y": 46153,
+      "y": 46387,
       "text": "Approved, not built · Fleet › Uptime",
       "kind": "title1",
       "maxW": 6120,
@@ -3193,7 +3364,7 @@
     },
     "desktop-ApprovednotbuiltFleetProvideraccounts-67": {
       "x": 0,
-      "y": 48981,
+      "y": 49215,
       "text": "VPN-703 row 22. Delete gets a confirm step (it had none). Keys are masked in the panel too, not only in the design.",
       "w": 640,
       "page": "desktop",
@@ -3202,7 +3373,7 @@
     },
     "desktop-ApprovednotbuiltFleetProvideraccounts": {
       "x": 0,
-      "y": 47843,
+      "y": 48077,
       "text": "Approved, not built · Fleet › Provider accounts",
       "kind": "title1",
       "maxW": 7680,
@@ -3210,7 +3381,7 @@
     },
     "desktop-ApprovednotbuiltCountriesConnectionLadder-69": {
       "x": 0,
-      "y": 52120,
+      "y": 52354,
       "text": "VPN-703 rows 12, 25, 38. Fleet page under Countries. Country orders use store country; fleet health and connects use IP country. A country row opens Country 360 › Connection order (editor next to evidence). Connect time by build → Analytics; AWG generations → Fleet › Servers.",
       "w": 640,
       "page": "desktop",
@@ -3219,7 +3390,7 @@
     },
     "desktop-ApprovednotbuiltCountriesConnectionLadder": {
       "x": 0,
-      "y": 49429,
+      "y": 49663,
       "text": "Approved, not built · Countries › Connection Ladder",
       "kind": "title1",
       "maxW": 10800,
@@ -3227,7 +3398,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-71": {
       "x": 0,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-703 row 29 (old Domain Health). Two zones: what we own (fleet, wiring check, client API directory) and what devices report (country verdicts, trend, raw reports). Country = store country * until P1.2 confirms it. Domain alerts and “Seen” stay in the Overview inbox. VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3236,7 +3407,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-72": {
       "x": 4680,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3245,7 +3416,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-73": {
       "x": 6240,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3254,7 +3425,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-74": {
       "x": 7800,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3263,7 +3434,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-75": {
       "x": 9360,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3272,7 +3443,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-76": {
       "x": 10920,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3281,7 +3452,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-77": {
       "x": 12480,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3290,7 +3461,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains-78": {
       "x": 14040,
-      "y": 55274,
+      "y": 55508,
       "text": "VPN-870 (board 2026-11-16, VPN-862 plan §4): one host list for every device; per country only the banned and promoted hosts. A banned host is never used there. At least 3 usable hosts per country with a ban. Network rows come only from our API.",
       "w": 640,
       "page": "desktop",
@@ -3299,7 +3470,7 @@
     },
     "desktop-ApprovednotbuiltCountriesAPIdomains": {
       "x": 0,
-      "y": 52568,
+      "y": 52802,
       "text": "Approved, not built · Countries › API domains",
       "kind": "title1",
       "maxW": 18600,
@@ -3307,7 +3478,7 @@
     },
     "desktop-ApprovednotbuiltMobile375Overview-80": {
       "x": 0,
-      "y": 59471,
+      "y": 59705,
       "text": "375 order: page question, alert inbox, countries below 99 % (MENA first, each with n; Iran, Russia, China in one short watch line), KPIs 2 per row, fleet as stacked rows, traffic. Same words and numbers as 1440.",
       "w": 375,
       "page": "desktop",
@@ -3316,7 +3487,7 @@
     },
     "desktop-ApprovednotbuiltMobile375Overview": {
       "x": 0,
-      "y": 55872,
+      "y": 56106,
       "text": "Approved, not built · Mobile 375 · Overview",
       "kind": "title1",
       "maxW": 2850,
@@ -3324,7 +3495,7 @@
     },
     "desktop-ProposalVPN2112Login-82": {
       "x": 0,
-      "y": 60971,
+      "y": 61205,
       "text": "VPN-2112. Same two fields. New: “Too many tries. Try again in N minutes.” (N from the server, HTTP 429; also when the password is right; the button is off until the wait ends) and “This account is closed.” Subtitle: “For panel admins only.” Default, Error, Busy, Dark stay as live (Login row).",
       "w": 640,
       "page": "desktop",
@@ -3333,7 +3504,7 @@
     },
     "desktop-ProposalVPN2112Login": {
       "x": 0,
-      "y": 59919,
+      "y": 60153,
       "text": "Proposal — VPN-2112 · Login",
       "kind": "title1",
       "maxW": 7110,
@@ -3341,7 +3512,7 @@
     },
     "desktop-ProposalVPN2112Setyourpassword-84": {
       "x": 0,
-      "y": 62471,
+      "y": 62705,
       "text": "VPN-2112. New page, opened from a setup link (/setup#…). No app shell, same look as Login. The name and username come from the link. Rule: at least 12 characters (turns green when met). Button: “Set password and sign in” → Overview, signed in. A used link and an expired link show no form: they say “ask the account manager for a new link”. A link the server does not know shows the “expired” text.",
       "w": 640,
       "page": "desktop",
@@ -3350,7 +3521,7 @@
     },
     "desktop-ProposalVPN2112Setyourpassword-85": {
       "x": 6240,
-      "y": 62383,
+      "y": 62617,
       "text": "A setup link is often opened on a phone: every state at 375. Fields 44 px. The username field is read-only (it helps password managers).",
       "w": 375,
       "page": "desktop",
@@ -3359,7 +3530,7 @@
     },
     "desktop-ProposalVPN2112Setyourpassword": {
       "x": 0,
-      "y": 61419,
+      "y": 61653,
       "text": "Proposal — VPN-2112 · Set your password",
       "kind": "title1",
       "maxW": 10575,
@@ -3367,7 +3538,7 @@
     },
     "desktop-ProposalVPN2112HeaderandChangemypassword-87": {
       "x": 0,
-      "y": 64090,
+      "y": 64324,
       "text": "VPN-2112. The account area shows the signed-in person: initial and name (“OP” goes). Menu: name, role and username; “Change my password”; theme and language (as live); “Log out” (as live). Admins (System group) shows only for the account manager.",
       "w": 640,
       "page": "desktop",
@@ -3376,7 +3547,7 @@
     },
     "desktop-ProposalVPN2112HeaderandChangemypassword-88": {
       "x": 6240,
-      "y": 64159,
+      "y": 64393,
       "text": "Errors stay in the dialog, under their field. Too many tries: same text as Login, the button is off. Success: the dialog closes and a toast says “Your password is changed.” The session stays signed in.",
       "w": 640,
       "page": "desktop",
@@ -3385,7 +3556,7 @@
     },
     "desktop-ProposalVPN2112HeaderandChangemypassword-89": {
       "x": 9360,
-      "y": 63883,
+      "y": 64117,
       "text": "375 drawer: the account block at the top, under the brand (initial, name, role, username) with “Change my password” and “Log out”, 44 px each. Admins in System for the account manager only.",
       "w": 375,
       "page": "desktop",
@@ -3394,7 +3565,7 @@
     },
     "desktop-ProposalVPN2112HeaderandChangemypassword-90": {
       "x": 9855,
-      "y": 63883,
+      "y": 64117,
       "text": "At 375 a form with several fields opens as a bottom sheet (IA §12). Buttons full width, main button on top.",
       "w": 375,
       "page": "desktop",
@@ -3403,7 +3574,7 @@
     },
     "desktop-ProposalVPN2112HeaderandChangemypassword": {
       "x": 0,
-      "y": 62919,
+      "y": 63153,
       "text": "Proposal — VPN-2112 · Header and Change my password",
       "kind": "title1",
       "maxW": 10725,
@@ -3411,7 +3582,7 @@
     },
     "desktop-ProposalVPN2112Admins-92": {
       "x": 0,
-      "y": 65778,
+      "y": 66012,
       "text": "VPN-2112. New page, System group, account manager only. Accounts come from the server: no Add button, no Delete button. Row actions: Create setup link, Close account / Open account. The account manager’s own row has no actions (own password: account menu; lost: server console, plan §1). A waiting row shows when its link ends.",
       "w": 640,
       "page": "desktop",
@@ -3420,7 +3591,7 @@
     },
     "desktop-ProposalVPN2112Admins-93": {
       "x": 3120,
-      "y": 65778,
+      "y": 66012,
       "text": "The link is shown once, only here. Copy button. It works once, for 24 hours. The secret part is after “#”. Close removes it from the screen; nobody can show it again. A new link for a waiting account replaces the old link.",
       "w": 640,
       "page": "desktop",
@@ -3429,7 +3600,7 @@
     },
     "desktop-ProposalVPN2112Admins-94": {
       "x": 12480,
-      "y": 65778,
+      "y": 66012,
       "text": "An action that fails keeps its dialog open with the error and an error id. Nothing changed. Same for a setup link and open account.",
       "w": 640,
       "page": "desktop",
@@ -3438,7 +3609,7 @@
     },
     "desktop-ProposalVPN2112Admins-95": {
       "x": 14040,
-      "y": 65745,
+      "y": 65979,
       "text": "Admin and read-only accounts do not see the menu item. If one opens the address, this state shows (no data).",
       "w": 640,
       "page": "desktop",
@@ -3447,7 +3618,7 @@
     },
     "desktop-ProposalVPN2112Admins": {
       "x": 0,
-      "y": 64607,
+      "y": 64841,
       "text": "Proposal — VPN-2112 · Admins",
       "kind": "title1",
       "maxW": 15480,
@@ -3455,7 +3626,7 @@
     },
     "desktop-ProposalVPN2112Changehistory-97": {
       "x": 0,
-      "y": 67397,
+      "y": 67631,
       "text": "VPN-2112. “Who” shows the person (initial and name). Old records keep “Panel”; machine calls show “Service key”. New filters: Person and Kind (Record changes, Sign-in events, Admin actions). The 5 record kinds keep their old → new lines. No edit or delete on any record.",
       "w": 640,
       "page": "desktop",
@@ -3464,7 +3635,7 @@
     },
     "desktop-ProposalVPN2112Changehistory-98": {
       "x": 4680,
-      "y": 67397,
+      "y": 67631,
       "text": "Sign-in events keep the IP address and the browser name (plan §9 Q4). A limit wait on an unknown name shows the typed name masked. The setup link itself is never shown.",
       "w": 640,
       "page": "desktop",
@@ -3473,7 +3644,7 @@
     },
     "desktop-ProposalVPN2112Changehistory-99": {
       "x": 6240,
-      "y": 67397,
+      "y": 67631,
       "text": "Every admin write: method, route, object id, result. Refused (403) and failed (500) actions are kept too.",
       "w": 640,
       "page": "desktop",
@@ -3482,7 +3653,7 @@
     },
     "desktop-ProposalVPN2112Changehistory": {
       "x": 0,
-      "y": 66226,
+      "y": 66460,
       "text": "Proposal — VPN-2112 · Change history",
       "kind": "title1",
       "maxW": 9240,
@@ -3490,7 +3661,7 @@
     },
     "desktop-ProposalVPN2162Signinsecondstep-101": {
       "x": 0,
-      "y": 68897,
+      "y": 69131,
       "text": "VPN-2162. After a right username and password. No app shell, Login look. One code field: 6 digits, inputmode numeric, autocomplete one-time-code; “Sign in” is on when 6 digits are in. “Use a recovery code” switches the field to one recovery code; “Back” goes to the first step. A wrong code counts in the same try limit as a wrong password (VPN-2112 texts).",
       "w": 640,
       "page": "desktop",
@@ -3499,7 +3670,7 @@
     },
     "desktop-ProposalVPN2162Signinsecondstep-102": {
       "x": 6240,
-      "y": 68915,
+      "y": 69149,
       "text": "Too many tries and account closed keep the VPN-2112 texts. A used recovery code and a wrong one get the same text (the server does not tell which).",
       "w": 640,
       "page": "desktop",
@@ -3508,7 +3679,7 @@
     },
     "desktop-ProposalVPN2162Signinsecondstep-103": {
       "x": 9360,
-      "y": 68809,
+      "y": 69043,
       "text": "375: the field opens the phone’s number keyboard (inputmode numeric). iOS and Android can fill the code from the app (autocomplete one-time-code). Field 52 px, links 44 px.",
       "w": 375,
       "page": "desktop",
@@ -3517,7 +3688,7 @@
     },
     "desktop-ProposalVPN2162Signinsecondstep": {
       "x": 0,
-      "y": 67845,
+      "y": 68079,
       "text": "Proposal — VPN-2162 · Sign-in, second step",
       "kind": "title1",
       "maxW": 11715,
@@ -3525,7 +3696,7 @@
     },
     "desktop-ProposalVPN2162Setuptwostepsignin-105": {
       "x": 0,
-      "y": 70415,
+      "y": 70649,
       "text": "VPN-2162. At the first sign-in after the second step is on for the account, or after a reset. After the password; no app shell. Three steps, no “later” button. The QR code and the key come from the server once; on the canvas they are drawn examples. Copy puts the key on the clipboard.",
       "w": 640,
       "page": "desktop",
@@ -3534,7 +3705,7 @@
     },
     "desktop-ProposalVPN2162Setuptwostepsignin-106": {
       "x": 4680,
-      "y": 70415,
+      "y": 70649,
       "text": "The recovery codes are shown once, only here. Continue is off until “I saved them” is checked, then opens Overview, signed in. The frames show 10 codes; the build plan sets the number.",
       "w": 640,
       "page": "desktop",
@@ -3543,7 +3714,7 @@
     },
     "desktop-ProposalVPN2162Setuptwostepsignin-107": {
       "x": 12480,
-      "y": 70327,
+      "y": 70561,
       "text": "On a phone the authenticator app is often on the same phone, so the key with Copy comes first. The QR code is smaller, for an app on another phone.",
       "w": 375,
       "page": "desktop",
@@ -3552,7 +3723,7 @@
     },
     "desktop-ProposalVPN2162Setuptwostepsignin": {
       "x": 0,
-      "y": 69363,
+      "y": 69597,
       "text": "Proposal — VPN-2162 · Set up two-step sign-in",
       "kind": "title1",
       "maxW": 15825,
@@ -3560,7 +3731,7 @@
     },
     "desktop-ProposalVPN2162Adminstwostepcolumnandreset-109": {
       "x": 0,
-      "y": 72034,
+      "y": 72268,
       "text": "VPN-2162. New column “Two-step sign-in”: Set up / Not set up; “—” for QA (ajan) (no second step). “Reset” is in the cell of a set-up account. The account manager’s own row has no reset (own lost phone: a recovery code, or the server console, plan §1). No delete button. The row actions wrap when the TR labels do not fit.",
       "w": 640,
       "page": "desktop",
@@ -3569,7 +3740,7 @@
     },
     "desktop-ProposalVPN2162Adminstwostepcolumnandreset-110": {
       "x": 7800,
-      "y": 72034,
+      "y": 72268,
       "text": "A failed reset keeps the dialog open with an error id. Nothing changed.",
       "w": 640,
       "page": "desktop",
@@ -3578,7 +3749,7 @@
     },
     "desktop-ProposalVPN2162Adminstwostepcolumnandreset": {
       "x": 0,
-      "y": 70863,
+      "y": 71097,
       "text": "Proposal — VPN-2162 · Admins, two-step column and reset",
       "kind": "title1",
       "maxW": 9240,
@@ -3586,7 +3757,7 @@
     },
     "desktop-ProposalVPN2162Headertwostepsignin-112": {
       "x": 0,
-      "y": 73620,
+      "y": 73854,
       "text": "VPN-2162. One new entry under “Change my password”: “Two-step sign-in” with its state. QA (ajan) does not see it. The VPN-2112 menu stays as it is.",
       "w": 640,
       "page": "desktop",
@@ -3595,7 +3766,7 @@
     },
     "desktop-ProposalVPN2162Headertwostepsignin-113": {
       "x": 3120,
-      "y": 73620,
+      "y": 73854,
       "text": "The dialog shows the state and the number of unused recovery codes. If the server does not give the number, that row is left out. New codes need a current code from the app.",
       "w": 640,
       "page": "desktop",
@@ -3604,7 +3775,7 @@
     },
     "desktop-ProposalVPN2162Headertwostepsignin-114": {
       "x": 6240,
-      "y": 73631,
+      "y": 73865,
       "text": "Same codes block as setup step 3. While the new codes show, the dialog has no × and Close is off until “I saved them” is checked.",
       "w": 640,
       "page": "desktop",
@@ -3613,7 +3784,7 @@
     },
     "desktop-ProposalVPN2162Headertwostepsignin-115": {
       "x": 9855,
-      "y": 73446,
+      "y": 73680,
       "text": "At 375 the dialog opens as a bottom sheet (IA §12). Buttons full width.",
       "w": 375,
       "page": "desktop",
@@ -3622,7 +3793,7 @@
     },
     "desktop-ProposalVPN2162Headertwostepsignin": {
       "x": 0,
-      "y": 72482,
+      "y": 72716,
       "text": "Proposal — VPN-2162 · Header, two-step sign-in",
       "kind": "title1",
       "maxW": 11220,
@@ -3630,7 +3801,7 @@
     },
     "desktop-ProposalVPN2162Changehistoryuserpageopened-117": {
       "x": 0,
-      "y": 75250,
+      "y": 75484,
       "text": "VPN-2162, read trail. Only a new record kind and its filter entry: time, person, which page, and the user by id only. Nothing else on the page changes. New sign-in event names: word table in IA §19 (no frame).",
       "w": 640,
       "page": "desktop",
@@ -3639,7 +3810,7 @@
     },
     "desktop-ProposalVPN2162Changehistoryuserpageopened": {
       "x": 0,
-      "y": 74079,
+      "y": 74313,
       "text": "Proposal — VPN-2162 · Change history, user page opened",
       "kind": "title1",
       "maxW": 3000,
@@ -3647,7 +3818,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-119": {
       "x": 0,
-      "y": 76902,
+      "y": 77136,
       "text": "VPN-2266. New page in Users & Support, under Users (/users/deletion-requests); the count is the Pending requests. Owner and admin roles. One row per request, never edited or deleted. Status filter: All / Pending / Deleted / Rejected. Row actions only on Pending rows: Reject, and User 360 when the row has a user. No edit, no delete. A pending row says how long it waits.",
       "w": 640,
       "page": "desktop",
@@ -3656,7 +3827,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-120": {
       "x": 10920,
-      "y": 76902,
+      "y": 77136,
       "text": "The list could not load: the card shows the error with an error id and Try again. The page header and New request stay.",
       "w": 640,
       "page": "desktop",
@@ -3665,7 +3836,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-121": {
       "x": 12480,
-      "y": 76869,
+      "y": 77103,
       "text": "Read-only account “QA (ajan)”: sees every row. A banner says what it cannot do. New request and Reject are off; hover shows “Read-only account”. User 360 links stay.",
       "w": 640,
       "page": "desktop",
@@ -3674,7 +3845,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-122": {
       "x": 15600,
-      "y": 76902,
+      "y": 77136,
       "text": "New request: channel (Support mail / App / Other), received date (today by default, not in the future), support ticket number (optional, never an e-mail address). Save writes a Pending row; the server gives the number. No user field: the user is found and deleted later in User 360.",
       "w": 640,
       "page": "desktop",
@@ -3683,7 +3854,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-123": {
       "x": 18720,
-      "y": 76710,
+      "y": 76944,
       "text": "Field errors under their field (ticket field holds an e-mail address; date in the future). Busy: fields off, “Saving…”. Save failed: the dialog stays open with the error id; nothing is saved.",
       "w": 640,
       "page": "desktop",
@@ -3692,7 +3863,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests": {
       "x": 0,
-      "y": 75698,
+      "y": 75932,
       "text": "Proposal — VPN-2266 · Deletion requests",
       "kind": "title1",
       "maxW": 21720,
@@ -3700,7 +3871,7 @@
     },
     "desktop-ProposalVPN2266Rejectarequest-125": {
       "x": 0,
-      "y": 78554,
+      "y": 78788,
       "text": "Reject on a Pending row. Reason code (User not found / Identity not verified / Duplicate / Other) and a short note with no personal data (length from the contract; 200 is a placeholder). The user is not deleted. Primary button, not red: nothing is deleted.",
       "w": 640,
       "page": "desktop",
@@ -3709,7 +3880,7 @@
     },
     "desktop-ProposalVPN2266Rejectarequest-126": {
       "x": 3120,
-      "y": 78786,
+      "y": 79020,
       "text": "No reason chosen; an e-mail address in the note. Busy. Failed with error id (nothing changed). The server says the request is not pending any more (another admin handled it): only Close.",
       "w": 640,
       "page": "desktop",
@@ -3718,7 +3889,7 @@
     },
     "desktop-ProposalVPN2266Rejectarequest": {
       "x": 0,
-      "y": 77350,
+      "y": 77584,
       "text": "Proposal — VPN-2266 · Reject a request",
       "kind": "title1",
       "maxW": 6120,
@@ -3726,7 +3897,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-128": {
       "x": 0,
-      "y": 80405,
+      "y": 80639,
       "text": "VPN-2266. Changes Desktop-User360-ConfirmDelete. “What goes and what stays”: group slots until the delete-user list on VPN-2201 exists (then each slot gets its name and items). Deletion request: number (optional), channel, received date, ticket number. No number → a new row (channel from the list, or Admin when there was no request). Type DELETE stays. Red button only here.",
       "w": 640,
       "page": "desktop",
@@ -3735,7 +3906,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-129": {
       "x": 3120,
-      "y": 80405,
+      "y": 80639,
       "text": "With a request number, channel, date and ticket come from that request and are off. The server checks the number when you press Delete user.",
       "w": 640,
       "page": "desktop",
@@ -3744,7 +3915,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-130": {
       "x": 6240,
-      "y": 80405,
+      "y": 80639,
       "text": "Request number not found or not pending: the server gives the reason; the panel shows its text under the field. Nothing is deleted.",
       "w": 640,
       "page": "desktop",
@@ -3753,7 +3924,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-131": {
       "x": 9360,
-      "y": 80405,
+      "y": 80639,
       "text": "After the run: records removed per group (from the server's `removed`), what stays, and the request number (the given one, or the new one). Close goes to Users: the user page is gone.",
       "w": 640,
       "page": "desktop",
@@ -3762,7 +3933,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-132": {
       "x": 12480,
-      "y": 80405,
+      "y": 80639,
       "text": "As Admins › action failed: the dialog stays open with the error and an error id. The user and the request are as before.",
       "w": 640,
       "page": "desktop",
@@ -3771,7 +3942,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-133": {
       "x": 15600,
-      "y": 80405,
+      "y": 80639,
       "text": "Read-only account: Delete user… (and Send push…) are off; hover shows “Read-only account”. The confirm step never opens.",
       "w": 640,
       "page": "desktop",
@@ -3780,7 +3951,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-134": {
       "x": 17160,
-      "y": 80198,
+      "y": 80432,
       "text": "At 375 the confirm step has several fields, so it opens as a bottom sheet (IA §12 rule 6). Groups in one column, fields one per row, buttons full width, red button on top. The sheet scrolls; the buttons stay.",
       "w": 375,
       "page": "desktop",
@@ -3789,10 +3960,194 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser": {
       "x": 0,
-      "y": 79234,
+      "y": 79468,
       "text": "Proposal — VPN-2266 · User 360, Delete user",
       "kind": "title1",
       "maxW": 19020,
+      "page": "desktop"
+    },
+    "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate-136": {
+      "x": 0,
+      "y": 82225,
+      "text": "VPN-2477, approval ca8b119a item 6. Changes Desktop-AppVersions-macOS. New: “Recommended (soft update)” (blue frame), as on iOS; data `deprecatedBelow` on the MacOS row. No MacOS row: all three fields show the iOS values, “From iOS”. New banner text. “What users see · macOS” now has the band; the row “Recommended update · Not shown on Mac” goes. Old app alert stays iOS only.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate-137": {
+      "x": 1560,
+      "y": 82225,
+      "text": "A saved MacOS row: no “uses iOS” chip, no iOS values. The three fields are the Mac row's own values; Save macOS sends latest, minimum and `deprecatedBelow`. Both soft fields empty = no notice (send nothing). Routes stay the iOS routes. Raise minimum asks first, as on iOS (Desktop-AppVersions-ConfirmMinimum, no change).",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate-138": {
+      "x": 3120,
+      "y": 82225,
+      "text": "Same checks as iOS: name and code both, or neither; the code is a whole number. Nothing is saved; the error is under the field and in the banner.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate": {
+      "x": 0,
+      "y": 81087,
+      "text": "Built, not live · VPN-2477 · App versions, macOS recommended update",
+      "kind": "title1",
+      "maxW": 4560,
+      "page": "desktop"
+    },
+    "desktop-BuiltnotliveVPN2477Connectfailurespressstate-140": {
+      "x": 0,
+      "y": 84455,
+      "text": "VPN-2477, approval ca8b119a item 1. Changes Desktop-Failures-Default (table, banner, tile foot). Data: `press` on each row (VPN-1854 routes R9). New column order: Received, Pressed, After the press, then today's columns. Received = today's time. Pressed = `press.at`, with “App time” (client) or “Session start” (session). After the press = `press.tunnel`. Phone offline = `phoneOffline`. Same press = `repeat`: row on grey, chip in Error. Status keeps today's values; Unresolved is grey now, red is only “No tunnel”.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477Connectfailurespressstate-141": {
+      "x": 4680,
+      "y": 84214,
+      "text": "Loading, empty and error are today's texts (ccFailures.table). Only the table card changes; tiles, chart and the two cards keep their own states.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477Connectfailurespressstate-142": {
+      "x": 6240,
+      "y": 84473,
+      "text": "1024: the same columns as 1440. The table scrolls in the card; Received stays fixed on the left. After the press is the third column, so it is always in view; Status is the last.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477Connectfailurespressstate-143": {
+      "x": 7384,
+      "y": 85569,
+      "text": "375: After the press is the first item of each row. Same press is a chip next to the server. Then Error, Pressed, Received (with Phone offline), Status, User.",
+      "w": 375,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2477Connectfailurespressstate": {
+      "x": 0,
+      "y": 82673,
+      "text": "Built, not live · VPN-2477 · Connect failures, press state",
+      "kind": "title1",
+      "maxW": 7759,
+      "page": "desktop"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket-145": {
+      "x": 0,
+      "y": 87155,
+      "text": "VPN-2481, approval 6cc3c7da item 1 (b). Data: `state` and `statusChangedAt` on every mail (VPN-1854 routes R2). New filter “Closed” (blue frame = new). In Closed, the list is newest closed first and each row says “Closed · date”. The ticket: grey “Closed” chip, a line with the close time, one button “Reopen”. No “Close ticket”, no reply box: reopen first, then answer.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket-146": {
+      "x": 1560,
+      "y": 87155,
+      "text": "All shows every state, so each row has its chip: Open, Answered, Closed. A closed ticket with no answer says “No answer was sent.” Open (7), the tab count, the Support badge and the Open tickets tile count only `state: open`: a closed ticket is never in them.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket-147": {
+      "x": 3120,
+      "y": 87155,
+      "text": "After “Close ticket” on an open or answered ticket: the ticket stays on screen with the Closed chip, it leaves the Open list (7 → 6), and a toast says where it went. Failure: crit toast “Could not change the ticket. Try again. Error id …”; nothing changes. Desktop-Support-Answered keeps “Reopen” and “Close ticket”; only its filter gets “Closed”.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket-148": {
+      "x": 4680,
+      "y": 87234,
+      "text": "1024: list 340 + ticket, as today. The four filter parts fit one row; no page-level sideways scroll.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket-149": {
+      "x": 5824,
+      "y": 86822,
+      "text": "375: the four filter parts fit 343 px (EN and TR). In Closed each row says “Closed · date”; a row opens the ticket.",
+      "w": 375,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket-150": {
+      "x": 6319,
+      "y": 86935,
+      "text": "375: one full-width “Reopen” button. Mobile-Support-Answered keeps “Reopen” and “Close ticket”.",
+      "w": 375,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481Supportaclosedticket": {
+      "x": 0,
+      "y": 86017,
+      "text": "Built, not live · VPN-2481 · Support, a closed ticket",
+      "kind": "title1",
+      "maxW": 6694,
+      "page": "desktop"
+    },
+    "desktop-BuiltnotliveVPN2481User360ticketstates-152": {
+      "x": 0,
+      "y": 88820,
+      "text": "Changes Desktop-User360-Support. “Closed” meant “answered” here before. Now the State column uses the three `state` words, as in Support: Open (warn), Answered (green), Closed (grey, closed in the panel). The Answer column says if an answer went out, and for a closed ticket the close date.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481User360ticketstates": {
+      "x": 0,
+      "y": 87682,
+      "text": "Built, not live · VPN-2481 · User 360, ticket states",
+      "kind": "title1",
+      "maxW": 1935,
+      "page": "desktop"
+    },
+    "desktop-BuiltnotliveVPN2481ReachabilityrulesreasoninSwitchhistory-154": {
+      "x": 0,
+      "y": 91774,
+      "text": "VPN-2481, approval 6cc3c7da item 1 (d). Data: `history[].reason` (routes R5). The reason is a line under who made the change: “Reason: …”, full text, never cut (at most 300 characters; 12 Nov is a long one). No reason (1 Nov, and every change before this release): no line, no placeholder. The reason is only here, not in Change history.",
+      "w": 640,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481ReachabilityrulesreasoninSwitchhistory-155": {
+      "x": 1560,
+      "y": 93125,
+      "text": "375: the same lines; a long reason wraps in the card. Changes the phase-2 frame Mobile-ReachRules-Default (Switch history only).",
+      "w": 375,
+      "page": "desktop",
+      "fill": "blue",
+      "size": "l"
+    },
+    "desktop-BuiltnotliveVPN2481ReachabilityrulesreasoninSwitchhistory": {
+      "x": 0,
+      "y": 90389,
+      "text": "Built, not live · VPN-2481 · Reachability rules, reason in Switch history",
+      "kind": "title1",
+      "maxW": 1935,
       "page": "desktop"
     }
   }
