@@ -2092,7 +2092,7 @@
       "x": 6240,
       "y": 76052,
       "w": 1440,
-      "h": 644,
+      "h": 657,
       "page": "desktop",
       "title": "Deletion requests · search states"
     },
@@ -2188,7 +2188,7 @@
       "x": 24960,
       "y": 76052,
       "w": 1440,
-      "h": 1386,
+      "h": 1404,
       "page": "desktop",
       "title": "New request · states"
     },
@@ -2202,7 +2202,7 @@
     },
     "Desktop-DeletionRequests-Reject.dc.html": {
       "x": 0,
-      "y": 78038,
+      "y": 78056,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2210,7 +2210,7 @@
     },
     "Desktop-DeletionRequests-Reject-TR.dc.html": {
       "x": 1560,
-      "y": 78038,
+      "y": 78056,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2218,7 +2218,7 @@
     },
     "Desktop-DeletionRequests-Reject-States.dc.html": {
       "x": 3120,
-      "y": 78038,
+      "y": 78056,
       "w": 1440,
       "h": 1272,
       "page": "desktop",
@@ -2226,7 +2226,7 @@
     },
     "Desktop-DeletionRequests-Rejected.dc.html": {
       "x": 4680,
-      "y": 78038,
+      "y": 78056,
       "w": 1440,
       "h": 1052,
       "page": "desktop",
@@ -2234,7 +2234,7 @@
     },
     "Desktop-User360-DeleteUser-Default.dc.html": {
       "x": 0,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2242,7 +2242,7 @@
     },
     "Desktop-User360-DeleteUser-Default-TR.dc.html": {
       "x": 1560,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2250,7 +2250,7 @@
     },
     "Desktop-User360-DeleteUser-Full.dc.html": {
       "x": 3120,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2258,7 +2258,7 @@
     },
     "Desktop-User360-DeleteUser-Full-TR.dc.html": {
       "x": 4680,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2266,7 +2266,7 @@
     },
     "Desktop-User360-DeleteUser-WithNumber.dc.html": {
       "x": 6240,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2274,7 +2274,7 @@
     },
     "Desktop-User360-DeleteUser-Request-States.dc.html": {
       "x": 7800,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1949,
       "page": "desktop",
@@ -2282,7 +2282,7 @@
     },
     "Desktop-User360-DeleteUser-FieldErrors.dc.html": {
       "x": 9360,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2290,7 +2290,7 @@
     },
     "Desktop-User360-DeleteUser-Refusals.dc.html": {
       "x": 10920,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 2117,
       "page": "desktop",
@@ -2298,7 +2298,7 @@
     },
     "Desktop-User360-DeleteUser-Busy.dc.html": {
       "x": 12480,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2306,7 +2306,7 @@
     },
     "Desktop-User360-DeleteUser-Failed.dc.html": {
       "x": 14040,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2314,7 +2314,7 @@
     },
     "Desktop-User360-DeleteUser-Result.dc.html": {
       "x": 15600,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2322,7 +2322,7 @@
     },
     "Desktop-User360-DeleteUser-Result-TR.dc.html": {
       "x": 17160,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2330,7 +2330,7 @@
     },
     "Desktop-User360-DeleteUser-Result-Rerun.dc.html": {
       "x": 18720,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2338,7 +2338,7 @@
     },
     "Desktop-User360-DeleteUser-Dark.dc.html": {
       "x": 20280,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2346,7 +2346,7 @@
     },
     "Desktop-User360-DeleteUser-ReadOnly.dc.html": {
       "x": 21840,
-      "y": 79910,
+      "y": 79928,
       "w": 1440,
       "h": 1019,
       "page": "desktop",
@@ -2354,7 +2354,7 @@
     },
     "Mobile-User360-DeleteUser-Default.dc.html": {
       "x": 23400,
-      "y": 79910,
+      "y": 79928,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2362,7 +2362,7 @@
     },
     "Mobile-User360-DeleteUser-Small.dc.html": {
       "x": 23895,
-      "y": 79910,
+      "y": 79928,
       "w": 375,
       "h": 667,
       "page": "desktop",
@@ -2370,7 +2370,7 @@
     },
     "Mobile-User360-DeleteUser-FieldErrors.dc.html": {
       "x": 24390,
-      "y": 79910,
+      "y": 79928,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2378,7 +2378,7 @@
     },
     "Mobile-User360-DeleteUser-Failed.dc.html": {
       "x": 24885,
-      "y": 79910,
+      "y": 79928,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2386,7 +2386,7 @@
     },
     "Mobile-User360-DeleteUser-Result.dc.html": {
       "x": 25380,
-      "y": 79910,
+      "y": 79928,
       "w": 375,
       "h": 812,
       "page": "desktop",
@@ -2394,7 +2394,7 @@
     },
     "Desktop-AppVersions-macOS-Soft.dc.html": {
       "x": 0,
-      "y": 82627,
+      "y": 82645,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2402,7 +2402,7 @@
     },
     "Desktop-AppVersions-macOS-OwnRow.dc.html": {
       "x": 1560,
-      "y": 82627,
+      "y": 82645,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2410,7 +2410,7 @@
     },
     "Desktop-AppVersions-macOS-SoftError.dc.html": {
       "x": 3120,
-      "y": 82627,
+      "y": 82645,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2418,7 +2418,7 @@
     },
     "Desktop-Failures-Press.dc.html": {
       "x": 0,
-      "y": 84213,
+      "y": 84231,
       "w": 1440,
       "h": 1630,
       "page": "desktop",
@@ -2426,7 +2426,7 @@
     },
     "Desktop-Failures-Press-Loading.dc.html": {
       "x": 1560,
-      "y": 84213,
+      "y": 84231,
       "w": 1440,
       "h": 1445,
       "page": "desktop",
@@ -2434,7 +2434,7 @@
     },
     "Desktop-Failures-Press-Empty.dc.html": {
       "x": 3120,
-      "y": 84213,
+      "y": 84231,
       "w": 1440,
       "h": 1389,
       "page": "desktop",
@@ -2442,7 +2442,7 @@
     },
     "Desktop-Failures-Press-Error.dc.html": {
       "x": 4680,
-      "y": 84213,
+      "y": 84231,
       "w": 1440,
       "h": 1389,
       "page": "desktop",
@@ -2450,7 +2450,7 @@
     },
     "Tablet-Failures-Press.dc.html": {
       "x": 6240,
-      "y": 84213,
+      "y": 84231,
       "w": 1024,
       "h": 1648,
       "page": "desktop",
@@ -2458,7 +2458,7 @@
     },
     "Mobile-Failures-Press.dc.html": {
       "x": 7384,
-      "y": 84213,
+      "y": 84231,
       "w": 375,
       "h": 2744,
       "page": "desktop",
@@ -2466,7 +2466,7 @@
     },
     "Desktop-Support-Closed.dc.html": {
       "x": 0,
-      "y": 87557,
+      "y": 87575,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2474,7 +2474,7 @@
     },
     "Desktop-Support-Closed-All.dc.html": {
       "x": 1560,
-      "y": 87557,
+      "y": 87575,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2482,7 +2482,7 @@
     },
     "Desktop-Support-JustClosed.dc.html": {
       "x": 3120,
-      "y": 87557,
+      "y": 87575,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2490,7 +2490,7 @@
     },
     "Tablet-Support-Closed.dc.html": {
       "x": 4680,
-      "y": 87557,
+      "y": 87575,
       "w": 1024,
       "h": 1065,
       "page": "desktop",
@@ -2498,7 +2498,7 @@
     },
     "Mobile-Support-Closed-List.dc.html": {
       "x": 5824,
-      "y": 87557,
+      "y": 87575,
       "w": 375,
       "h": 653,
       "page": "desktop",
@@ -2506,7 +2506,7 @@
     },
     "Mobile-Support-Closed-Ticket.dc.html": {
       "x": 6319,
-      "y": 87557,
+      "y": 87575,
       "w": 375,
       "h": 766,
       "page": "desktop",
@@ -2514,7 +2514,7 @@
     },
     "Desktop-User360-Support-States.dc.html": {
       "x": 0,
-      "y": 89222,
+      "y": 89240,
       "w": 1440,
       "h": 986,
       "page": "desktop",
@@ -2522,7 +2522,7 @@
     },
     "Mobile-User360-Support-States.dc.html": {
       "x": 1560,
-      "y": 89222,
+      "y": 89240,
       "w": 375,
       "h": 2107,
       "page": "desktop",
@@ -2530,7 +2530,7 @@
     },
     "Desktop-ReachRules-Reason.dc.html": {
       "x": 0,
-      "y": 91929,
+      "y": 91947,
       "w": 1440,
       "h": 1233,
       "page": "desktop",
@@ -2538,7 +2538,7 @@
     },
     "Mobile-ReachRules-Reason.dc.html": {
       "x": 1560,
-      "y": 91929,
+      "y": 91947,
       "w": 375,
       "h": 2584,
       "page": "desktop",
@@ -3908,7 +3908,7 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-120": {
       "x": 6240,
-      "y": 76728,
+      "y": 76741,
       "text": "Search by request number: 1 to 16 letters, digits or “-”, any part of the number, upper and lower case the same. It works together with the status filter.",
       "w": 640,
       "page": "desktop",
@@ -3962,8 +3962,8 @@
     },
     "desktop-ProposalVPN2266Deletionrequests-126": {
       "x": 24960,
-      "y": 77470,
-      "text": "Field errors under their field; one text for every kind of personal data. No user has this id (server). Busy. Save failed: the dialog stays open; nothing is saved.",
+      "y": 77488,
+      "text": "Field errors under their field; one text for every kind of personal data. No user has this id (server). Busy. The server refused: nothing changed, Try again. No answer: the request can be saved already, so there is no Try again; Look in the list closes the dialog and loads the list again.",
       "w": 640,
       "page": "desktop",
       "fill": "blue",
@@ -3979,7 +3979,7 @@
     },
     "desktop-ProposalVPN2266Rejectarequest-128": {
       "x": 0,
-      "y": 79122,
+      "y": 79140,
       "text": "Reject on a Pending row. Reason code and a short note (at most 200 characters, no personal data). The note is optional, but required with “Other”. The user is not deleted. Primary button, not red: nothing is deleted.",
       "w": 640,
       "page": "desktop",
@@ -3988,8 +3988,8 @@
     },
     "desktop-ProposalVPN2266Rejectarequest-129": {
       "x": 3120,
-      "y": 79342,
-      "text": "No reason, and personal data in the note. “Other” without a note. Busy. Failed (nothing changed). Not pending any more: only Close. A delete already started on it: only Close, run Delete user again.",
+      "y": 79360,
+      "text": "No reason, and personal data in the note. “Other” without a note. Busy. No answer: it can be rejected already; a second try is safe, because a rejected request answers “not pending any more”. Not pending any more: only Close. A delete already started on it: only Close, run Delete user again.",
       "w": 640,
       "page": "desktop",
       "fill": "blue",
@@ -3997,7 +3997,7 @@
     },
     "desktop-ProposalVPN2266Rejectarequest": {
       "x": 0,
-      "y": 77918,
+      "y": 77936,
       "text": "Proposal — VPN-2266 · Reject a request",
       "kind": "title1",
       "maxW": 6120,
@@ -4005,7 +4005,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-131": {
       "x": 0,
-      "y": 80961,
+      "y": 80979,
       "text": "VPN-2266. Changes Desktop-User360-ConfirmDelete. Drawn for 1440 × 900: title and buttons stay, the body scrolls. Four groups with the same weight. The Users list opens the same dialog.",
       "w": 640,
       "page": "desktop",
@@ -4014,7 +4014,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-132": {
       "x": 3120,
-      "y": 80961,
+      "y": 80979,
       "text": "The whole body without the scroll, to read all of it. In the panel the dialog is never higher than the window minus 112 px.",
       "w": 640,
       "page": "desktop",
@@ -4023,7 +4023,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-133": {
       "x": 6240,
-      "y": 80961,
+      "y": 80979,
       "text": "The user has one pending request: it is filled in, and channel, date and ticket show from it and are off. “No request” is not offered, because the server closes this request anyway.",
       "w": 640,
       "page": "desktop",
@@ -4032,7 +4032,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-134": {
       "x": 7800,
-      "y": 81891,
+      "y": 81909,
       "text": "The lower part of the dialog. The dialog first reads the pending requests of the user. One: filled in. Two or more: choose one. None: No request (Admin) is the default, and date and ticket show only for Support mail, App or Other. Could not load: Delete user is off.",
       "w": 640,
       "page": "desktop",
@@ -4041,8 +4041,8 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-135": {
       "x": 10920,
-      "y": 82059,
-      "text": "The lower part of the dialog. A refused number: text under the field. Other refusals: a message under the title. After a new request is saved, its number is filled in, so a second try writes no second request.",
+      "y": 82077,
+      "text": "The lower part of the dialog. A refused number: text under the field. Other refusals: a message under the title. After a new request is saved, its number is filled in, so a second try writes no second request. No answer when the request was saved: the delete does not start; the panel reads the pending requests of this user again (Delete user is off until they load) and fills in the request it finds.",
       "w": 640,
       "page": "desktop",
       "fill": "blue",
@@ -4050,7 +4050,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-136": {
       "x": 14040,
-      "y": 80961,
+      "y": 80979,
       "text": "The run stopped halfway, or no answer came. Never “Nothing changed”: some data can be gone. The message stays under the title while the body scrolls. Button: Delete user again.",
       "w": 640,
       "page": "desktop",
@@ -4059,7 +4059,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-137": {
       "x": 15600,
-      "y": 80961,
+      "y": 80979,
       "text": "After the run: the count of each row of “Goes” and “Row stays, identifiers go” (from the server's `removed`; 0 shows as 0) and the request number. Close goes to Users.",
       "w": 640,
       "page": "desktop",
@@ -4068,7 +4068,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-138": {
       "x": 21840,
-      "y": 80961,
+      "y": 80979,
       "text": "Read-only account: Delete user… (and Send push…) are off; hover shows “Read-only account”. The confirm step never opens.",
       "w": 640,
       "page": "desktop",
@@ -4077,7 +4077,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser-139": {
       "x": 23400,
-      "y": 80754,
+      "y": 80772,
       "text": "At 375 the confirm step opens as a bottom sheet (IA §12 rule 6). Groups in one column, one field per row, buttons full width, red on top. The body scrolls; the title and the buttons stay.",
       "w": 375,
       "page": "desktop",
@@ -4086,7 +4086,7 @@
     },
     "desktop-ProposalVPN2266User360Deleteuser": {
       "x": 0,
-      "y": 79790,
+      "y": 79808,
       "text": "Proposal — VPN-2266 · User 360, Delete user",
       "kind": "title1",
       "maxW": 25755,
@@ -4094,7 +4094,7 @@
     },
     "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate-141": {
       "x": 0,
-      "y": 83645,
+      "y": 83663,
       "text": "VPN-2477, approval ca8b119a item 6. Changes Desktop-AppVersions-macOS. New: “Recommended (soft update)” (blue frame), as on iOS; data `deprecatedBelow` on the MacOS row. No MacOS row: all three fields show the iOS values, “From iOS”. New banner text. “What users see · macOS” now has the band; the row “Recommended update · Not shown on Mac” goes. Old app alert stays iOS only.",
       "w": 640,
       "page": "desktop",
@@ -4103,7 +4103,7 @@
     },
     "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate-142": {
       "x": 1560,
-      "y": 83645,
+      "y": 83663,
       "text": "A saved MacOS row: no “uses iOS” chip, no iOS values. The three fields are the Mac row's own values; Save macOS sends latest, minimum and `deprecatedBelow`. Both soft fields empty = no notice (send nothing). Routes stay the iOS routes. Raise minimum asks first, as on iOS (Desktop-AppVersions-ConfirmMinimum, no change).",
       "w": 640,
       "page": "desktop",
@@ -4112,7 +4112,7 @@
     },
     "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate-143": {
       "x": 3120,
-      "y": 83645,
+      "y": 83663,
       "text": "Same checks as iOS: name and code both, or neither; the code is a whole number. Nothing is saved; the error is under the field and in the banner.",
       "w": 640,
       "page": "desktop",
@@ -4121,7 +4121,7 @@
     },
     "desktop-BuiltnotliveVPN2477AppversionsmacOSrecommendedupdate": {
       "x": 0,
-      "y": 82507,
+      "y": 82525,
       "text": "Built, not live · VPN-2477 · App versions, macOS recommended update",
       "kind": "title1",
       "maxW": 4560,
@@ -4129,7 +4129,7 @@
     },
     "desktop-BuiltnotliveVPN2477Connectfailurespressstate-145": {
       "x": 0,
-      "y": 85875,
+      "y": 85893,
       "text": "VPN-2477, approval ca8b119a item 1. Changes Desktop-Failures-Default (table, banner, tile foot). Data: `press` on each row (VPN-1854 routes R9). New column order: Received, Pressed, After the press, then today's columns. Received = today's time. Pressed = `press.at`, with “App time” (client) or “Session start” (session). After the press = `press.tunnel`. Phone offline = `phoneOffline`. Same press = `repeat`: row on grey, chip in Error. Status keeps today's values; Unresolved is grey now, red is only “No tunnel”.",
       "w": 640,
       "page": "desktop",
@@ -4138,7 +4138,7 @@
     },
     "desktop-BuiltnotliveVPN2477Connectfailurespressstate-146": {
       "x": 4680,
-      "y": 85634,
+      "y": 85652,
       "text": "Loading, empty and error are today's texts (ccFailures.table). Only the table card changes; tiles, chart and the two cards keep their own states.",
       "w": 640,
       "page": "desktop",
@@ -4147,7 +4147,7 @@
     },
     "desktop-BuiltnotliveVPN2477Connectfailurespressstate-147": {
       "x": 6240,
-      "y": 85893,
+      "y": 85911,
       "text": "1024: the same columns as 1440. The table scrolls in the card; Received stays fixed on the left. After the press is the third column, so it is always in view; Status is the last.",
       "w": 640,
       "page": "desktop",
@@ -4156,7 +4156,7 @@
     },
     "desktop-BuiltnotliveVPN2477Connectfailurespressstate-148": {
       "x": 7384,
-      "y": 86989,
+      "y": 87007,
       "text": "375: After the press is the first item of each row. Same press is a chip next to the server. Then Error, Pressed, Received (with Phone offline), Status, User.",
       "w": 375,
       "page": "desktop",
@@ -4165,7 +4165,7 @@
     },
     "desktop-BuiltnotliveVPN2477Connectfailurespressstate": {
       "x": 0,
-      "y": 84093,
+      "y": 84111,
       "text": "Built, not live · VPN-2477 · Connect failures, press state",
       "kind": "title1",
       "maxW": 7759,
@@ -4173,7 +4173,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket-150": {
       "x": 0,
-      "y": 88575,
+      "y": 88593,
       "text": "VPN-2481, approval 6cc3c7da item 1 (b). Data: `state` and `statusChangedAt` on every mail (VPN-1854 routes R2). New filter “Closed” (blue frame = new). In Closed, the list is newest closed first and each row says “Closed · date”. The ticket: grey “Closed” chip, a line with the close time, one button “Reopen”. No “Close ticket”, no reply box: reopen first, then answer.",
       "w": 640,
       "page": "desktop",
@@ -4182,7 +4182,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket-151": {
       "x": 1560,
-      "y": 88575,
+      "y": 88593,
       "text": "All shows every state, so each row has its chip: Open, Answered, Closed. A closed ticket with no answer says “No answer was sent.” Open (7), the tab count, the Support badge and the Open tickets tile count only `state: open`: a closed ticket is never in them.",
       "w": 640,
       "page": "desktop",
@@ -4191,7 +4191,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket-152": {
       "x": 3120,
-      "y": 88575,
+      "y": 88593,
       "text": "After “Close ticket” on an open or answered ticket: the ticket stays on screen with the Closed chip, it leaves the Open list (7 → 6), and a toast says where it went. Failure: crit toast “Could not change the ticket. Try again. Error id …”; nothing changes. Desktop-Support-Answered keeps “Reopen” and “Close ticket”; only its filter gets “Closed”.",
       "w": 640,
       "page": "desktop",
@@ -4200,7 +4200,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket-153": {
       "x": 4680,
-      "y": 88654,
+      "y": 88672,
       "text": "1024: list 340 + ticket, as today. The four filter parts fit one row; no page-level sideways scroll.",
       "w": 640,
       "page": "desktop",
@@ -4209,7 +4209,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket-154": {
       "x": 5824,
-      "y": 88242,
+      "y": 88260,
       "text": "375: the four filter parts fit 343 px (EN and TR). In Closed each row says “Closed · date”; a row opens the ticket.",
       "w": 375,
       "page": "desktop",
@@ -4218,7 +4218,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket-155": {
       "x": 6319,
-      "y": 88355,
+      "y": 88373,
       "text": "375: one full-width “Reopen” button. Mobile-Support-Answered keeps “Reopen” and “Close ticket”.",
       "w": 375,
       "page": "desktop",
@@ -4227,7 +4227,7 @@
     },
     "desktop-BuiltnotliveVPN2481Supportaclosedticket": {
       "x": 0,
-      "y": 87437,
+      "y": 87455,
       "text": "Built, not live · VPN-2481 · Support, a closed ticket",
       "kind": "title1",
       "maxW": 6694,
@@ -4235,7 +4235,7 @@
     },
     "desktop-BuiltnotliveVPN2481User360ticketstates-157": {
       "x": 0,
-      "y": 90240,
+      "y": 90258,
       "text": "Changes Desktop-User360-Support. “Closed” meant “answered” here before. Now the State column uses the three `state` words, as in Support: Open (warn), Answered (green), Closed (grey, closed in the panel). The Answer column says if an answer went out, and for a closed ticket the close date.",
       "w": 640,
       "page": "desktop",
@@ -4244,7 +4244,7 @@
     },
     "desktop-BuiltnotliveVPN2481User360ticketstates": {
       "x": 0,
-      "y": 89102,
+      "y": 89120,
       "text": "Built, not live · VPN-2481 · User 360, ticket states",
       "kind": "title1",
       "maxW": 1935,
@@ -4252,7 +4252,7 @@
     },
     "desktop-BuiltnotliveVPN2481ReachabilityrulesreasoninSwitchhistory-159": {
       "x": 0,
-      "y": 93194,
+      "y": 93212,
       "text": "VPN-2481, approval 6cc3c7da item 1 (d). Data: `history[].reason` (routes R5). The reason is a line under who made the change: “Reason: …”, full text, never cut (at most 300 characters; 12 Nov is a long one). No reason (1 Nov, and every change before this release): no line, no placeholder. The reason is only here, not in Change history.",
       "w": 640,
       "page": "desktop",
@@ -4261,7 +4261,7 @@
     },
     "desktop-BuiltnotliveVPN2481ReachabilityrulesreasoninSwitchhistory-160": {
       "x": 1560,
-      "y": 94545,
+      "y": 94563,
       "text": "375: the same lines; a long reason wraps in the card. Changes the phase-2 frame Mobile-ReachRules-Default (Switch history only).",
       "w": 375,
       "page": "desktop",
@@ -4270,7 +4270,7 @@
     },
     "desktop-BuiltnotliveVPN2481ReachabilityrulesreasoninSwitchhistory": {
       "x": 0,
-      "y": 91809,
+      "y": 91827,
       "text": "Built, not live · VPN-2481 · Reachability rules, reason in Switch history",
       "kind": "title1",
       "maxW": 1935,
